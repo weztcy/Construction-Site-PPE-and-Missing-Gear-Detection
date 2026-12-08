@@ -1,0 +1,5 @@
+file,status,error,json_output,overlay_output,detection_count
+outputs/artifacts/predictions/_test_inputs/mixed_folder/broken.jpg,error_corrupt_or_unreadable,No module named 'pi_heif',,,0
+outputs/artifacts/predictions/_test_inputs/mixed_folder/readme.txt,error_unsupported_format,Unsupported file extension '.txt',,,0
+outputs/artifacts/predictions/_test_inputs/mixed_folder/sample.jpg,ok,,outputs/artifacts/predictions/mixed_folder_test/json/sample.json,outputs/artifacts/predictions/mixed_folder_test/overlays/sample_overlay.png,9
+outputs/artifacts/predictions/_test_inputs/mixed_folder/sub/sample.jpg,ok,,outputs/artifacts/predictions/mixed_folder_test/json/sample_9799137e.json,outputs/artifacts/predictions/mixed_folder_test/overlays/sample_9799137e_overlay.png,14

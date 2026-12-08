@@ -1,0 +1,2 @@
+file,status,error,json_output,overlay_output,detection_count
+outputs/artifacts/predictions/_test_inputs/corrupt_single.jpg,error_corrupt_or_unreadable,No module named 'pi_heif',,,0

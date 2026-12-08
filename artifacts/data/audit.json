@@ -1,0 +1,224 @@
+{
+  "dataset_name": "Ultralytics Construction-PPE",
+  "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+  "source_composition": "Combines human-collected and generated construction images with expert human annotation and AI auto-annotation reviewed/corrected by Ultralytics (Nov 2026). Local metadata includes split, SHA-256, annotation counts, and image dimensions; no site ID or camera ID metadata is provided locally.",
+  "manifest_record_count": 1000,
+  "split_image_counts": {
+    "train": 800,
+    "val": 200
+  },
+  "total_images_valid": 1000,
+  "split_box_counts": {
+    "train": 11902,
+    "val": 2961
+  },
+  "total_boxes_valid": 14863,
+  "unpaired_files": [],
+  "issue_summary": {
+    "boundary_overshoot_minor": 94,
+    "near_duplicate_candidate": 3
+  },
+  "repaired_box_count": 94,
+  "exact_duplicate_groups": [],
+  "near_duplicate_grouped_pairs": 3,
+  "near_duplicate_candidates_reviewed": 13,
+  "orientation_counts": {
+    "landscape": 577,
+    "portrait": 282,
+    "square": 141
+  },
+  "class_names": [
+    "helmet",
+    "gloves",
+    "vest",
+    "boots",
+    "goggles",
+    "Person",
+    "no_helmet",
+    "no_goggle",
+    "no_gloves",
+    "no_boots",
+    "forklift",
+    "no_vest"
+  ],
+  "class_counts_total": {
+    "helmet": 1576,
+    "gloves": 1929,
+    "vest": 1816,
+    "boots": 2484,
+    "goggles": 751,
+    "Person": 2443,
+    "no_helmet": 813,
+    "no_goggle": 347,
+    "no_gloves": 1042,
+    "no_boots": 747,
+    "forklift": 348,
+    "no_vest": 567
+  },
+  "class_counts_by_split": {
+    "train": {
+      "helmet": 1282,
+      "gloves": 1548,
+      "vest": 1476,
+      "boots": 2003,
+      "goggles": 612,
+      "Person": 1962,
+      "no_helmet": 634,
+      "no_goggle": 265,
+      "no_gloves": 839,
+      "no_boots": 569,
+      "forklift": 275,
+      "no_vest": 437
+    },
+    "val": {
+      "helmet": 294,
+      "gloves": 381,
+      "vest": 340,
+      "boots": 481,
+      "goggles": 139,
+      "Person": 481,
+      "no_helmet": 179,
+      "no_goggle": 82,
+      "no_gloves": 203,
+      "no_boots": 178,
+      "forklift": 73,
+      "no_vest": 130
+    }
+  },
+  "small_box_area_threshold": 0.0025,
+  "box_area_stats": {
+    "helmet": {
+      "count": 1576,
+      "min": 1.3258800000000001e-05,
+      "p25": 0.0003677722,
+      "median": 0.0027316137,
+      "mean": 0.00811776429305203,
+      "p75": 0.0129466105,
+      "max": 0.1196080834,
+      "small_box_fraction": 0.491751269035533,
+      "small_box_count": 775
+    },
+    "gloves": {
+      "count": 1929,
+      "min": 3e-05,
+      "p25": 0.0011459844,
+      "median": 0.0039356857,
+      "mean": 0.0049767661499481594,
+      "p75": 0.0067150000000000005,
+      "max": 0.0575706537,
+      "small_box_fraction": 0.35199585277345774,
+      "small_box_count": 679
+    },
+    "vest": {
+      "count": 1816,
+      "min": 2.69514e-05,
+      "p25": 0.0013955374,
+      "median": 0.00830662075,
+      "mean": 0.03733933109710903,
+      "p75": 0.06592936615,
+      "max": 0.3710991906000001,
+      "small_box_fraction": 0.3463656387665198,
+      "small_box_count": 629
+    },
+    "boots": {
+      "count": 2484,
+      "min": 2.5e-05,
+      "p25": 0.000509071,
+      "median": 0.0041262530999999995,
+      "mean": 0.006224085745330112,
+      "p75": 0.009832271775,
+      "max": 0.06184424959999999,
+      "small_box_fraction": 0.4396135265700483,
+      "small_box_count": 1092
+    },
+    "goggles": {
+      "count": 751,
+      "min": 0.00013199999999999998,
+      "p25": 0.002886382,
+      "median": 0.0043370505,
+      "mean": 0.005343936763448735,
+      "p75": 0.006372583750000001,
+      "max": 0.060776,
+      "small_box_fraction": 0.17709720372836218,
+      "small_box_count": 133
+    },
+    "Person": {
+      "count": 2443,
+      "min": 4.4e-05,
+      "p25": 0.0032351713000000003,
+      "median": 0.028771857999999997,
+      "mean": 0.13380886661320096,
+      "p75": 0.24014913775,
+      "max": 0.8619361674,
+      "small_box_fraction": 0.21940237413016783,
+      "small_box_count": 536
+    },
+    "no_helmet": {
+      "count": 813,
+      "min": 1.2e-05,
+      "p25": 0.00013600000000000003,
+      "median": 0.0006770082000000001,
+      "mean": 0.007212263841758918,
+      "p75": 0.011115267,
+      "max": 0.0952506324,
+      "small_box_fraction": 0.6088560885608856,
+      "small_box_count": 495
+    },
+    "no_goggle": {
+      "count": 347,
+      "min": 5.6e-05,
+      "p25": 0.000352,
+      "median": 0.000693,
+      "mean": 0.0009687320648414985,
+      "p75": 0.0010934999999999999,
+      "max": 0.0307614298,
+      "small_box_fraction": 0.9567723342939481,
+      "small_box_count": 332
+    },
+    "no_gloves": {
+      "count": 1042,
+      "min": 1.6e-05,
+      "p25": 0.00025625,
+      "median": 0.0014485492499999998,
+      "mean": 0.003071479935700576,
+      "p75": 0.0043043579999999994,
+      "max": 0.0527359317,
+      "small_box_fraction": 0.6026871401151631,
+      "small_box_count": 628
+    },
+    "no_boots": {
+      "count": 747,
+      "min": 3e-05,
+      "p25": 0.0008538415999999999,
+      "median": 0.0048008628,
+      "mean": 0.006494393734002677,
+      "p75": 0.00963545315,
+      "max": 0.0734082381,
+      "small_box_fraction": 0.3413654618473896,
+      "small_box_count": 255
+    },
+    "forklift": {
+      "count": 348,
+      "min": 0.0007919999999999998,
+      "p25": 0.031522905549999994,
+      "median": 0.32866328300000003,
+      "mean": 0.3419686431395115,
+      "p75": 0.598794462,
+      "max": 1.0,
+      "small_box_fraction": 0.02586206896551724,
+      "small_box_count": 9
+    },
+    "no_vest": {
+      "count": 567,
+      "min": 4.9000000000000005e-05,
+      "p25": 0.0007608812,
+      "median": 0.02499,
+      "mean": 0.04451280575661375,
+      "p75": 0.07153718255,
+      "max": 0.37940126159999993,
+      "small_box_fraction": 0.35802469135802467,
+      "small_box_count": 203
+    }
+  },
+  "overall_small_box_fraction": 0.3879432146942071
+}

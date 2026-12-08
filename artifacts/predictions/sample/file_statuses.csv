@@ -1,0 +1,2 @@
+file,status,error,json_output,overlay_output,detection_count
+dataset/raw/construction-ppe/construction-ppe/images/train/source-012007571544d108ad62099e53b8a827.jpg,ok,,outputs/artifacts/predictions/sample/json/source-012007571544d108ad62099e53b8a827.json,outputs/artifacts/predictions/sample/overlays/source-012007571544d108ad62099e53b8a827_overlay.png,36

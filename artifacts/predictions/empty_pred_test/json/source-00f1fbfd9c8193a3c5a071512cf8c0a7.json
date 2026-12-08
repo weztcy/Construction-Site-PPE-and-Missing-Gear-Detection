@@ -1,0 +1,23 @@
+{
+  "image_name": "source-00f1fbfd9c8193a3c5a071512cf8c0a7.jpg",
+  "source_path": "dataset/raw/construction-ppe/construction-ppe/images/val/source-00f1fbfd9c8193a3c5a071512cf8c0a7.jpg",
+  "original_dimensions": {
+    "width": 2048,
+    "height": 1536
+  },
+  "preprocessing": {
+    "imgsz": 960,
+    "letterbox_ratio": 0.46875,
+    "letterbox_pad_xy": [
+      0.0,
+      120.0
+    ],
+    "normalize_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "conf_threshold": 0.99,
+  "detection_count": 0,
+  "detections": []
+}

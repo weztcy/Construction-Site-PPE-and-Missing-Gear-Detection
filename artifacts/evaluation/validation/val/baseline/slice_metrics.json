@@ -1,0 +1,37 @@
+{
+  "small_box_area_threshold": 0.0025,
+  "small_boxes": {
+    "gt_count": 977,
+    "matched_tp": 458,
+    "recall": 0.4687819856704197
+  },
+  "larger_boxes": {
+    "gt_count": 1388,
+    "matched_tp": 1311,
+    "recall": 0.9445244956772334
+  },
+  "small_ppe_classes": [
+    "helmet",
+    "gloves",
+    "boots",
+    "goggles",
+    "no_helmet",
+    "no_goggle",
+    "no_gloves",
+    "no_boots"
+  ],
+  "ppe_classes": [
+    "helmet",
+    "gloves",
+    "vest",
+    "boots",
+    "goggles"
+  ],
+  "no_ppe_classes": [
+    "no_helmet",
+    "no_goggle",
+    "no_gloves",
+    "no_boots",
+    "no_vest"
+  ]
+}

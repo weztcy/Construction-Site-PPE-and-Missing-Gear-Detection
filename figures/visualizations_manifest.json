@@ -1,0 +1,113 @@
+{
+  "protocol_path": "outputs/artifacts/evaluation/protocol.json",
+  "visualizations": {
+    "01_class_distribution.png": {
+      "file": "outputs/visualizations/01_class_distribution.png",
+      "split_class_counts": {
+        "train": {
+          "helmet": 1024,
+          "gloves": 1240,
+          "vest": 1173,
+          "boots": 1624,
+          "goggles": 490,
+          "Person": 1565,
+          "no_helmet": 505,
+          "no_goggle": 210,
+          "no_gloves": 670,
+          "no_boots": 451,
+          "forklift": 219,
+          "no_vest": 350
+        },
+        "val": {
+          "helmet": 256,
+          "gloves": 304,
+          "vest": 302,
+          "boots": 377,
+          "goggles": 121,
+          "Person": 395,
+          "no_helmet": 129,
+          "no_goggle": 54,
+          "no_gloves": 169,
+          "no_boots": 116,
+          "forklift": 56,
+          "no_vest": 86
+        },
+        "holdout": {
+          "helmet": 294,
+          "gloves": 381,
+          "vest": 340,
+          "boots": 481,
+          "goggles": 139,
+          "Person": 481,
+          "no_helmet": 179,
+          "no_goggle": 82,
+          "no_gloves": 203,
+          "no_boots": 178,
+          "forklift": 73,
+          "no_vest": 130
+        }
+      }
+    },
+    "02_box_size_distribution.png": {
+      "file": "outputs/visualizations/02_box_size_distribution.png",
+      "small_pct_by_class": {
+        "no_helmet": 60.88560885608856,
+        "no_goggle": 95.95375722543352,
+        "no_gloves": 60.26871401151631,
+        "helmet": 49.23761118170267,
+        "gloves": 35.27272727272727,
+        "boots": 43.996776792908946,
+        "goggles": 17.733333333333334,
+        "no_boots": 34.22818791946309,
+        "vest": 34.655647382920115,
+        "no_vest": 35.86572438162544,
+        "Person": 21.958213846784105,
+        "forklift": 2.586206896551724
+      }
+    },
+    "03_training_curves.png": {
+      "file": "outputs/visualizations/03_training_curves.png",
+      "runs": {
+        "baseline": {
+          "run_id": "baseline-01",
+          "imgsz": 640,
+          "epochs": 35,
+          "best_epoch_map50_95": 35,
+          "peak_val_map50_95": 0.48756,
+          "peak_val_map50": 0.69169
+        },
+        "variant": {
+          "run_id": "variant-01",
+          "imgsz": 960,
+          "epochs": 35,
+          "best_epoch_map50_95": 35,
+          "peak_val_map50_95": 0.53651,
+          "peak_val_map50": 0.75765
+        }
+      }
+    },
+    "04_holdout_metrics.png": {
+      "file": "outputs/visualizations/04_holdout_metrics.png"
+    },
+    "05_prediction_examples.png": {
+      "file": "outputs/visualizations/05_prediction_examples.png",
+      "selected_examples": [
+        {
+          "image_id": "val__ultralytics-ppe-nov2026-024",
+          "category": "Kasus Benar (Deteksi Akurat)",
+          "reason": "TP=52, FP=7, FN=9 dari 61 GT box"
+        },
+        {
+          "image_id": "val__source-560a65e44fe956bc3c118c607d5f8c05",
+          "category": "APD Kecil / Terhalang (FN Tinggi)",
+          "reason": "FN=22, TP=15 (terdapat objek kecil/oklusi yang terlewat)"
+        },
+        {
+          "image_id": "val__source-ab1fb85dccb8e6325a99fca62a476ef7",
+          "category": "Salah Deteksi no_* (FP)",
+          "reason": "FP=11 (termasuk salah prediksi kelas no_*), TP=21, FN=9"
+        }
+      ]
+    }
+  }
+}

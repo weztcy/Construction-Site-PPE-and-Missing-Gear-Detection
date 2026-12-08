@@ -1,0 +1,123 @@
+{
+  "image_name": "sample.jpg",
+  "source_path": "outputs/artifacts/predictions/_test_inputs/mixed_folder/sample.jpg",
+  "original_dimensions": {
+    "width": 2048,
+    "height": 1536
+  },
+  "preprocessing": {
+    "imgsz": 960,
+    "letterbox_ratio": 0.46875,
+    "letterbox_pad_xy": [
+      0.0,
+      120.0
+    ],
+    "normalize_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "conf_threshold": 0.25,
+  "detection_count": 9,
+  "detections": [
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "confidence": 0.96353,
+      "bbox_xyxy": [
+        736.91,
+        408.2,
+        1123.72,
+        1438.06
+      ]
+    },
+    {
+      "class_id": 8,
+      "class_name": "no_gloves",
+      "confidence": 0.92087,
+      "bbox_xyxy": [
+        1047.22,
+        857.37,
+        1106.55,
+        932.77
+      ]
+    },
+    {
+      "class_id": 8,
+      "class_name": "no_gloves",
+      "confidence": 0.877623,
+      "bbox_xyxy": [
+        749.58,
+        899.72,
+        796.82,
+        956.25
+      ]
+    },
+    {
+      "class_id": 11,
+      "class_name": "no_vest",
+      "confidence": 0.862226,
+      "bbox_xyxy": [
+        815.69,
+        544.21,
+        1043.1,
+        927.42
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "confidence": 0.811353,
+      "bbox_xyxy": [
+        911.66,
+        1313.39,
+        982.56,
+        1425.35
+      ]
+    },
+    {
+      "class_id": 6,
+      "class_name": "no_helmet",
+      "confidence": 0.567436,
+      "bbox_xyxy": [
+        846.04,
+        423.35,
+        953.36,
+        593.25
+      ]
+    },
+    {
+      "class_id": 9,
+      "class_name": "no_boots",
+      "confidence": 0.50502,
+      "bbox_xyxy": [
+        946.17,
+        1117.34,
+        990.75,
+        1191.09
+      ]
+    },
+    {
+      "class_id": 6,
+      "class_name": "no_helmet",
+      "confidence": 0.470537,
+      "bbox_xyxy": [
+        845.68,
+        423.78,
+        946.8,
+        510.11
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "no_goggle",
+      "confidence": 0.375248,
+      "bbox_xyxy": [
+        860.86,
+        504.96,
+        936.67,
+        534.0
+      ]
+    }
+  ]
+}

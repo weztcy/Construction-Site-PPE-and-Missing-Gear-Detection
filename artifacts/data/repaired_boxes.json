@@ -1,0 +1,1788 @@
+[
+  {
+    "sample_id": "train/source-3978abe9cfed5d8a5faa5a98dfe4b00a",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/source-3978abe9cfed5d8a5faa5a98dfe4b00a.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.40233,
+      0.57478,
+      0.28817,
+      0.85045
+    ],
+    "repaired": [
+      0.40233,
+      0.5747774999999999,
+      0.2881699999999999,
+      0.8504450000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/source-6432776643522ab4c03763dc7e393f0d",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/source-6432776643522ab4c03763dc7e393f0d.txt",
+    "line": 2,
+    "class_id": 5,
+    "orig": [
+      0.35312,
+      0.69672,
+      0.2444,
+      0.60657
+    ],
+    "repaired": [
+      0.35312,
+      0.6967175,
+      0.24439999999999998,
+      0.606565
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/source-c71f4bf2906e8722611490448d962654",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/source-c71f4bf2906e8722611490448d962654.txt",
+    "line": 7,
+    "class_id": 5,
+    "orig": [
+      0.25928,
+      0.66115,
+      0.19515,
+      0.67771
+    ],
+    "repaired": [
+      0.25928,
+      0.6611475,
+      0.19515000000000002,
+      0.677705
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/source-de031000ca69a5d000c5b9c021f86309",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/source-de031000ca69a5d000c5b9c021f86309.txt",
+    "line": 3,
+    "class_id": 0,
+    "orig": [
+      0.45727,
+      0.01104,
+      0.02042,
+      0.02209
+    ],
+    "repaired": [
+      0.45727,
+      0.0110425,
+      0.020419999999999994,
+      0.022085
+    ],
+    "max_violation": 4.999999999999796e-06
+  },
+  {
+    "sample_id": "train/source-f2c0cc19bce353d225ec84760d453285",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/source-f2c0cc19bce353d225ec84760d453285.txt",
+    "line": 11,
+    "class_id": 10,
+    "orig": [
+      0.09124,
+      0.63818,
+      0.18249,
+      0.23058
+    ],
+    "repaired": [
+      0.0912425,
+      0.63818,
+      0.182485,
+      0.23058
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-001",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-001.txt",
+    "line": 25,
+    "class_id": 5,
+    "orig": [
+      0.05827,
+      0.5371,
+      0.11655,
+      0.35605
+    ],
+    "repaired": [
+      0.058272500000000005,
+      0.5371,
+      0.11654500000000001,
+      0.35605
+    ],
+    "max_violation": 4.9999999999980616e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-035",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-035.txt",
+    "line": 12,
+    "class_id": 5,
+    "orig": [
+      0.28103,
+      0.54269,
+      0.26857,
+      0.91463
+    ],
+    "repaired": [
+      0.28103,
+      0.5426875,
+      0.26857,
+      0.914625
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-062",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-062.txt",
+    "line": 7,
+    "class_id": 10,
+    "orig": [
+      0.53971,
+      0.35757,
+      0.92058,
+      0.71515
+    ],
+    "repaired": [
+      0.53971,
+      0.35757249999999996,
+      0.92058,
+      0.7151449999999999
+    ],
+    "max_violation": 4.999999999977245e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-067",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-067.txt",
+    "line": 1,
+    "class_id": 5,
+    "orig": [
+      0.63085,
+      0.56114,
+      0.51852,
+      0.87773
+    ],
+    "repaired": [
+      0.6308499999999999,
+      0.5611375000000001,
+      0.5185199999999999,
+      0.8777250000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-093",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-093.txt",
+    "line": 7,
+    "class_id": 5,
+    "orig": [
+      0.58691,
+      0.52176,
+      0.2536,
+      0.95649
+    ],
+    "repaired": [
+      0.58691,
+      0.5217575000000001,
+      0.25360000000000005,
+      0.956485
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-095",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-095.txt",
+    "line": 12,
+    "class_id": 0,
+    "orig": [
+      0.04679,
+      0.01909,
+      0.09359,
+      0.03818
+    ],
+    "repaired": [
+      0.0467925,
+      0.01909,
+      0.093585,
+      0.03818
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-103",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-103.txt",
+    "line": 2,
+    "class_id": 6,
+    "orig": [
+      0.85869,
+      0.36013,
+      0.28263,
+      0.25283
+    ],
+    "repaired": [
+      0.8586875,
+      0.36013,
+      0.282625,
+      0.25283
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-109",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-109.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.55125,
+      0.5453,
+      0.33568,
+      0.90941
+    ],
+    "repaired": [
+      0.55125,
+      0.5452975,
+      0.33568,
+      0.909405
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-129",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-129.txt",
+    "line": 9,
+    "class_id": 5,
+    "orig": [
+      0.12141,
+      0.52212,
+      0.24283,
+      0.95576
+    ],
+    "repaired": [
+      0.1214125,
+      0.5221199999999999,
+      0.242825,
+      0.9557599999999999
+    ],
+    "max_violation": 4.999999999991123e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-169",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-169.txt",
+    "line": 7,
+    "class_id": 5,
+    "orig": [
+      0.4331,
+      0.52374,
+      0.17212,
+      0.95253
+    ],
+    "repaired": [
+      0.4331,
+      0.5237375,
+      0.17211999999999994,
+      0.9525250000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-176",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-176.txt",
+    "line": 11,
+    "class_id": 5,
+    "orig": [
+      0.29055,
+      0.52176,
+      0.35157,
+      0.95649
+    ],
+    "repaired": [
+      0.29055,
+      0.5217575000000001,
+      0.35156999999999994,
+      0.956485
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-185",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-185.txt",
+    "line": 7,
+    "class_id": 10,
+    "orig": [
+      0.44175,
+      0.51266,
+      0.8835,
+      0.97469
+    ],
+    "repaired": [
+      0.44175,
+      0.5126575,
+      0.8835,
+      0.974685
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-201",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-201.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.49755,
+      0.52621,
+      0.2536,
+      0.94759
+    ],
+    "repaired": [
+      0.49755,
+      0.5262074999999999,
+      0.25359999999999994,
+      0.9475850000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-206",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-206.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.73486,
+      0.51544,
+      0.24692,
+      0.96913
+    ],
+    "repaired": [
+      0.73486,
+      0.5154375,
+      0.24692000000000003,
+      0.969125
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-212",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-212.txt",
+    "line": 6,
+    "class_id": 5,
+    "orig": [
+      0.63127,
+      0.58933,
+      0.73747,
+      0.67947
+    ],
+    "repaired": [
+      0.6312675000000001,
+      0.58933,
+      0.737465,
+      0.67947
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-217",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-217.txt",
+    "line": 11,
+    "class_id": 3,
+    "orig": [
+      0.62989,
+      0.96036,
+      0.15967,
+      0.07929
+    ],
+    "repaired": [
+      0.62989,
+      0.9603575,
+      0.15966999999999998,
+      0.07928500000000005
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-218",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-218.txt",
+    "line": 12,
+    "class_id": 10,
+    "orig": [
+      0.74205,
+      0.3252,
+      0.51591,
+      0.60655
+    ],
+    "repaired": [
+      0.7420475,
+      0.3252,
+      0.5159050000000001,
+      0.60655
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-226",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-226.txt",
+    "line": 1,
+    "class_id": 0,
+    "orig": [
+      0.46876,
+      0.09701,
+      0.20105,
+      0.19403
+    ],
+    "repaired": [
+      0.46876,
+      0.0970125,
+      0.20105000000000006,
+      0.194025
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-226",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-226.txt",
+    "line": 4,
+    "class_id": 2,
+    "orig": [
+      0.75051,
+      0.3719,
+      0.49892,
+      0.74381
+    ],
+    "repaired": [
+      0.75051,
+      0.3719025,
+      0.49892000000000003,
+      0.743805
+    ],
+    "max_violation": 4.999999999977245e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-230",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-230.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.54347,
+      0.52493,
+      0.3903,
+      0.95015
+    ],
+    "repaired": [
+      0.54347,
+      0.5249275,
+      0.39030000000000004,
+      0.950145
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-231",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-231.txt",
+    "line": 3,
+    "class_id": 5,
+    "orig": [
+      0.09193,
+      0.50001,
+      0.18387,
+      0.99998
+    ],
+    "repaired": [
+      0.0919325,
+      0.5000100000000001,
+      0.183865,
+      0.9999800000000001
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-242",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-242.txt",
+    "line": 7,
+    "class_id": 10,
+    "orig": [
+      0.39003,
+      0.45174,
+      0.78007,
+      0.90348
+    ],
+    "repaired": [
+      0.3900325,
+      0.45174,
+      0.780065,
+      0.90348
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-256",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-256.txt",
+    "line": 15,
+    "class_id": 5,
+    "orig": [
+      0.33252,
+      0.52374,
+      0.2135,
+      0.95253
+    ],
+    "repaired": [
+      0.33252,
+      0.5237375,
+      0.21350000000000002,
+      0.9525250000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-261",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-261.txt",
+    "line": 6,
+    "class_id": 3,
+    "orig": [
+      0.68995,
+      0.97295,
+      0.11875,
+      0.05411
+    ],
+    "repaired": [
+      0.68995,
+      0.9729475,
+      0.11874999999999991,
+      0.05410500000000007
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-267",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-267.txt",
+    "line": 1,
+    "class_id": 5,
+    "orig": [
+      0.60645,
+      0.57565,
+      0.35605,
+      0.84871
+    ],
+    "repaired": [
+      0.60645,
+      0.5756475000000001,
+      0.35605,
+      0.848705
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-268",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-268.txt",
+    "line": 8,
+    "class_id": 10,
+    "orig": [
+      0.50144,
+      0.46611,
+      0.94855,
+      0.93223
+    ],
+    "repaired": [
+      0.50144,
+      0.46611250000000004,
+      0.94855,
+      0.9322250000000001
+    ],
+    "max_violation": 4.999999999977245e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-301",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-301.txt",
+    "line": 12,
+    "class_id": 3,
+    "orig": [
+      0.28029,
+      0.93857,
+      0.07691,
+      0.12287
+    ],
+    "repaired": [
+      0.28029,
+      0.9385675,
+      0.07691000000000003,
+      0.122865
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-301",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-301.txt",
+    "line": 16,
+    "class_id": 5,
+    "orig": [
+      0.31151,
+      0.55148,
+      0.20558,
+      0.89705
+    ],
+    "repaired": [
+      0.31151,
+      0.5514775000000001,
+      0.20557999999999998,
+      0.8970450000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-302",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-302.txt",
+    "line": 4,
+    "class_id": 3,
+    "orig": [
+      0.64015,
+      0.94016,
+      0.04138,
+      0.11969
+    ],
+    "repaired": [
+      0.64015,
+      0.9401575,
+      0.04137999999999997,
+      0.11968500000000004
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-304",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-304.txt",
+    "line": 8,
+    "class_id": 9,
+    "orig": [
+      0.22216,
+      0.96036,
+      0.20092,
+      0.07929
+    ],
+    "repaired": [
+      0.22216000000000002,
+      0.9603575,
+      0.20092000000000002,
+      0.07928500000000005
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-306",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-306.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.5073,
+      0.50639,
+      0.25425,
+      0.98723
+    ],
+    "repaired": [
+      0.5073,
+      0.5063875,
+      0.25425000000000003,
+      0.987225
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-316",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-316.txt",
+    "line": 15,
+    "class_id": 5,
+    "orig": [
+      0.22673,
+      0.5122,
+      0.45347,
+      0.72273
+    ],
+    "repaired": [
+      0.2267325,
+      0.5122,
+      0.453465,
+      0.7227299999999999
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-331",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-331.txt",
+    "line": 1,
+    "class_id": 5,
+    "orig": [
+      0.10748,
+      0.50001,
+      0.21497,
+      0.99998
+    ],
+    "repaired": [
+      0.10748250000000001,
+      0.5000100000000001,
+      0.21496500000000002,
+      0.9999800000000001
+    ],
+    "max_violation": 4.999999999991123e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-376",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-376.txt",
+    "line": 10,
+    "class_id": 5,
+    "orig": [
+      0.77977,
+      0.49463,
+      0.2233,
+      0.98927
+    ],
+    "repaired": [
+      0.77977,
+      0.49463250000000003,
+      0.22330000000000005,
+      0.9892650000000001
+    ],
+    "max_violation": 4.999999999977245e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-391",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-391.txt",
+    "line": 4,
+    "class_id": 5,
+    "orig": [
+      0.62596,
+      0.50001,
+      0.74809,
+      0.99998
+    ],
+    "repaired": [
+      0.6259575,
+      0.5000100000000001,
+      0.7480850000000001,
+      0.9999800000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-401",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-401.txt",
+    "line": 9,
+    "class_id": 5,
+    "orig": [
+      0.5415,
+      0.51266,
+      0.24179,
+      0.97469
+    ],
+    "repaired": [
+      0.5415,
+      0.5126575,
+      0.24178999999999995,
+      0.974685
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-407",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-407.txt",
+    "line": 10,
+    "class_id": 10,
+    "orig": [
+      0.7724,
+      0.35207,
+      0.45521,
+      0.48885
+    ],
+    "repaired": [
+      0.7723975,
+      0.35207,
+      0.4552050000000001,
+      0.48885
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-412",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-412.txt",
+    "line": 4,
+    "class_id": 2,
+    "orig": [
+      0.29512,
+      0.2705,
+      0.59025,
+      0.36388
+    ],
+    "repaired": [
+      0.2951225,
+      0.2705,
+      0.590245,
+      0.36388
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-412",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-412.txt",
+    "line": 6,
+    "class_id": 5,
+    "orig": [
+      0.42522,
+      0.48569,
+      0.85045,
+      0.97138
+    ],
+    "repaired": [
+      0.4252225,
+      0.48569,
+      0.850445,
+      0.97138
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-429",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-429.txt",
+    "line": 11,
+    "class_id": 11,
+    "orig": [
+      0.05352,
+      0.48876,
+      0.10705,
+      0.35404
+    ],
+    "repaired": [
+      0.0535225,
+      0.48876,
+      0.107045,
+      0.3540400000000001
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-436",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-436.txt",
+    "line": 3,
+    "class_id": 1,
+    "orig": [
+      0.04679,
+      0.44189,
+      0.09359,
+      0.0867
+    ],
+    "repaired": [
+      0.0467925,
+      0.44189,
+      0.093585,
+      0.0867
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-467",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-467.txt",
+    "line": 2,
+    "class_id": 5,
+    "orig": [
+      0.45974,
+      0.52708,
+      0.44005,
+      0.94585
+    ],
+    "repaired": [
+      0.4597399999999999,
+      0.5270775000000001,
+      0.44004999999999994,
+      0.945845
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-476",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-476.txt",
+    "line": 10,
+    "class_id": 5,
+    "orig": [
+      0.73829,
+      0.51581,
+      0.21149,
+      0.96839
+    ],
+    "repaired": [
+      0.73829,
+      0.5158075,
+      0.21148999999999996,
+      0.968385
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-477",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-477.txt",
+    "line": 10,
+    "class_id": 5,
+    "orig": [
+      0.51073,
+      0.53738,
+      0.14058,
+      0.92525
+    ],
+    "repaired": [
+      0.51073,
+      0.5373775000000001,
+      0.14057999999999998,
+      0.9252450000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-491",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-491.txt",
+    "line": 4,
+    "class_id": 5,
+    "orig": [
+      0.56983,
+      0.55441,
+      0.66235,
+      0.89119
+    ],
+    "repaired": [
+      0.56983,
+      0.5544074999999999,
+      0.66235,
+      0.8911850000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-509",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-509.txt",
+    "line": 6,
+    "class_id": 3,
+    "orig": [
+      0.50831,
+      0.96526,
+      0.14319,
+      0.06949
+    ],
+    "repaired": [
+      0.50831,
+      0.9652575,
+      0.14318999999999998,
+      0.06948500000000002
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-514",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-514.txt",
+    "line": 6,
+    "class_id": 3,
+    "orig": [
+      0.66455,
+      0.94594,
+      0.0499,
+      0.10813
+    ],
+    "repaired": [
+      0.66455,
+      0.9459375,
+      0.049900000000000055,
+      0.10812500000000003
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-515",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-515.txt",
+    "line": 11,
+    "class_id": 5,
+    "orig": [
+      0.33472,
+      0.52415,
+      0.1485,
+      0.95171
+    ],
+    "repaired": [
+      0.33472,
+      0.5241475,
+      0.14849999999999997,
+      0.951705
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-555",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-555.txt",
+    "line": 13,
+    "class_id": 5,
+    "orig": [
+      0.73339,
+      0.5789,
+      0.41968,
+      0.84221
+    ],
+    "repaired": [
+      0.73339,
+      0.5788975000000001,
+      0.41968000000000005,
+      0.8422050000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-557",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-557.txt",
+    "line": 12,
+    "class_id": 10,
+    "orig": [
+      0.67874,
+      0.25658,
+      0.64253,
+      0.45388
+    ],
+    "repaired": [
+      0.6787375,
+      0.2565799999999999,
+      0.642525,
+      0.45387999999999995
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-558",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-558.txt",
+    "line": 13,
+    "class_id": 5,
+    "orig": [
+      0.20889,
+      0.52688,
+      0.41779,
+      0.94624
+    ],
+    "repaired": [
+      0.20889249999999998,
+      0.52688,
+      0.41778499999999996,
+      0.94624
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-559",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-559.txt",
+    "line": 21,
+    "class_id": 5,
+    "orig": [
+      0.74855,
+      0.52969,
+      0.25951,
+      0.94063
+    ],
+    "repaired": [
+      0.74855,
+      0.5296875000000001,
+      0.25951000000000013,
+      0.940625
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-568",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-568.txt",
+    "line": 3,
+    "class_id": 5,
+    "orig": [
+      0.45557,
+      0.54291,
+      0.29751,
+      0.91419
+    ],
+    "repaired": [
+      0.45557,
+      0.5429075000000001,
+      0.29751000000000005,
+      0.914185
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-585",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-585.txt",
+    "line": 3,
+    "class_id": 10,
+    "orig": [
+      0.41135,
+      0.52488,
+      0.82271,
+      0.90126
+    ],
+    "repaired": [
+      0.4113525,
+      0.52488,
+      0.822705,
+      0.90126
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-588",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-588.txt",
+    "line": 7,
+    "class_id": 5,
+    "orig": [
+      0.41946,
+      0.53587,
+      0.44733,
+      0.92827
+    ],
+    "repaired": [
+      0.41945999999999994,
+      0.5358674999999999,
+      0.44732999999999995,
+      0.9282650000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-595",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-595.txt",
+    "line": 15,
+    "class_id": 5,
+    "orig": [
+      0.1024,
+      0.50217,
+      0.20481,
+      0.99565
+    ],
+    "repaired": [
+      0.10240250000000001,
+      0.50217,
+      0.20480500000000001,
+      0.9956499999999999
+    ],
+    "max_violation": 4.999999999991123e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-605",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-605.txt",
+    "line": 14,
+    "class_id": 5,
+    "orig": [
+      0.26564,
+      0.57999,
+      0.33294,
+      0.84003
+    ],
+    "repaired": [
+      0.26564,
+      0.5799875,
+      0.33294,
+      0.840025
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-611",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-611.txt",
+    "line": 6,
+    "class_id": 3,
+    "orig": [
+      0.78466,
+      0.94965,
+      0.10689,
+      0.10071
+    ],
+    "repaired": [
+      0.78466,
+      0.9496475,
+      0.10688999999999993,
+      0.10070500000000004
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-611",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-611.txt",
+    "line": 7,
+    "class_id": 5,
+    "orig": [
+      0.58302,
+      0.56114,
+      0.52255,
+      0.87773
+    ],
+    "repaired": [
+      0.5830200000000001,
+      0.5611375000000001,
+      0.5225500000000001,
+      0.8777250000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-618",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-618.txt",
+    "line": 9,
+    "class_id": 5,
+    "orig": [
+      0.251,
+      0.51884,
+      0.32639,
+      0.96233
+    ],
+    "repaired": [
+      0.251,
+      0.5188375000000001,
+      0.32638999999999996,
+      0.9623250000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-626",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-626.txt",
+    "line": 5,
+    "class_id": 4,
+    "orig": [
+      0.66455,
+      0.08387,
+      0.15175,
+      0.16775
+    ],
+    "repaired": [
+      0.66455,
+      0.0838725,
+      0.15175000000000005,
+      0.167745
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-626",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-626.txt",
+    "line": 7,
+    "class_id": 10,
+    "orig": [
+      0.30652,
+      0.47924,
+      0.61305,
+      0.95848
+    ],
+    "repaired": [
+      0.30652250000000003,
+      0.47924,
+      0.6130450000000001,
+      0.95848
+    ],
+    "max_violation": 4.999999999977245e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-640",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-640.txt",
+    "line": 9,
+    "class_id": 5,
+    "orig": [
+      0.74154,
+      0.49312,
+      0.51691,
+      0.98625
+    ],
+    "repaired": [
+      0.74154,
+      0.4931225,
+      0.51691,
+      0.986245
+    ],
+    "max_violation": 4.999999999977245e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-643",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-643.txt",
+    "line": 5,
+    "class_id": 3,
+    "orig": [
+      0.66944,
+      0.93023,
+      0.07883,
+      0.13955
+    ],
+    "repaired": [
+      0.66944,
+      0.9302275,
+      0.07882999999999996,
+      0.13954500000000003
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-643",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-643.txt",
+    "line": 7,
+    "class_id": 5,
+    "orig": [
+      0.55665,
+      0.55496,
+      0.35656,
+      0.89009
+    ],
+    "repaired": [
+      0.55665,
+      0.5549575,
+      0.35656,
+      0.890085
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-644",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-644.txt",
+    "line": 4,
+    "class_id": 2,
+    "orig": [
+      0.26148,
+      0.18696,
+      0.31408,
+      0.37393
+    ],
+    "repaired": [
+      0.26148,
+      0.18696249999999998,
+      0.31408,
+      0.37392499999999995
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-644",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-644.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.34887,
+      0.49883,
+      0.51751,
+      0.99767
+    ],
+    "repaired": [
+      0.34887000000000007,
+      0.4988325,
+      0.5175100000000001,
+      0.997665
+    ],
+    "max_violation": 4.999999999977245e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-662",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-662.txt",
+    "line": 4,
+    "class_id": 2,
+    "orig": [
+      0.77669,
+      0.62449,
+      0.44663,
+      0.32515
+    ],
+    "repaired": [
+      0.7766875,
+      0.62449,
+      0.44662500000000005,
+      0.32515000000000005
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-676",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-676.txt",
+    "line": 11,
+    "class_id": 5,
+    "orig": [
+      0.83397,
+      0.50378,
+      0.19515,
+      0.99245
+    ],
+    "repaired": [
+      0.83397,
+      0.5037775,
+      0.19514999999999993,
+      0.992445
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-694",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-694.txt",
+    "line": 7,
+    "class_id": 5,
+    "orig": [
+      0.62353,
+      0.51669,
+      0.3284,
+      0.96663
+    ],
+    "repaired": [
+      0.62353,
+      0.5166875,
+      0.3284,
+      0.9666250000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-701",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-701.txt",
+    "line": 6,
+    "class_id": 3,
+    "orig": [
+      0.59226,
+      0.91669,
+      0.06569,
+      0.16663
+    ],
+    "repaired": [
+      0.59226,
+      0.9166875,
+      0.06569000000000003,
+      0.16662500000000002
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "train/ultralytics-ppe-nov2026-704",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/train/ultralytics-ppe-nov2026-704.txt",
+    "line": 3,
+    "class_id": 5,
+    "orig": [
+      0.48025,
+      0.5556,
+      0.49641,
+      0.88881
+    ],
+    "repaired": [
+      0.48025000000000007,
+      0.5555975,
+      0.4964100000000001,
+      0.8888050000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-048",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-048.txt",
+    "line": 21,
+    "class_id": 5,
+    "orig": [
+      0.7832,
+      0.57826,
+      0.27462,
+      0.84349
+    ],
+    "repaired": [
+      0.7832,
+      0.5782575000000001,
+      0.27461999999999986,
+      0.843485
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-050",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-050.txt",
+    "line": 20,
+    "class_id": 5,
+    "orig": [
+      0.22784,
+      0.5371,
+      0.45569,
+      0.8238
+    ],
+    "repaired": [
+      0.2278425,
+      0.5371000000000001,
+      0.455685,
+      0.8238000000000001
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-100",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-100.txt",
+    "line": 3,
+    "class_id": 1,
+    "orig": [
+      0.0581,
+      0.47732,
+      0.11621,
+      0.03877
+    ],
+    "repaired": [
+      0.0581025,
+      0.47732,
+      0.116205,
+      0.03876999999999997
+    ],
+    "max_violation": 4.9999999999980616e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-122",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-122.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.58984,
+      0.52176,
+      0.40586,
+      0.95649
+    ],
+    "repaired": [
+      0.58984,
+      0.5217575000000001,
+      0.40585999999999994,
+      0.956485
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-147",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-147.txt",
+    "line": 7,
+    "class_id": 5,
+    "orig": [
+      0.49709,
+      0.54703,
+      0.40664,
+      0.90595
+    ],
+    "repaired": [
+      0.49709,
+      0.5470275,
+      0.40664,
+      0.905945
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-323",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-323.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.45608,
+      0.52882,
+      0.22467,
+      0.94237
+    ],
+    "repaired": [
+      0.45608,
+      0.5288174999999999,
+      0.22467000000000004,
+      0.9423650000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-349",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-349.txt",
+    "line": 4,
+    "class_id": 5,
+    "orig": [
+      0.65136,
+      0.60774,
+      0.46697,
+      0.78453
+    ],
+    "repaired": [
+      0.65136,
+      0.6077375,
+      0.46697000000000005,
+      0.784525
+    ],
+    "max_violation": 4.999999999810711e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-399",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-399.txt",
+    "line": 10,
+    "class_id": 5,
+    "orig": [
+      0.75537,
+      0.5614,
+      0.35908,
+      0.87721
+    ],
+    "repaired": [
+      0.75537,
+      0.5613975,
+      0.35908000000000007,
+      0.877205
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-448",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-448.txt",
+    "line": 6,
+    "class_id": 5,
+    "orig": [
+      0.35692,
+      0.53284,
+      0.25686,
+      0.93433
+    ],
+    "repaired": [
+      0.35692,
+      0.5328375000000001,
+      0.25686,
+      0.9343250000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-471",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-471.txt",
+    "line": 5,
+    "class_id": 3,
+    "orig": [
+      0.60156,
+      0.96526,
+      0.13591,
+      0.06949
+    ],
+    "repaired": [
+      0.60156,
+      0.9652575,
+      0.13590999999999998,
+      0.06948500000000002
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-472",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-472.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.74365,
+      0.54269,
+      0.32387,
+      0.91463
+    ],
+    "repaired": [
+      0.74365,
+      0.5426875,
+      0.3238700000000001,
+      0.914625
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-473",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-473.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.5415,
+      0.52026,
+      0.23777,
+      0.95949
+    ],
+    "repaired": [
+      0.5415,
+      0.5202575,
+      0.23777000000000004,
+      0.959485
+    ],
+    "max_violation": 4.999999999810711e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-548",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-548.txt",
+    "line": 7,
+    "class_id": 10,
+    "orig": [
+      0.1654,
+      0.49486,
+      0.33081,
+      0.98972
+    ],
+    "repaired": [
+      0.1654025,
+      0.49486,
+      0.330805,
+      0.98972
+    ],
+    "max_violation": 5.0000000000050004e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-572",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-572.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.46363,
+      0.51147,
+      0.24179,
+      0.97707
+    ],
+    "repaired": [
+      0.46363,
+      0.5114675,
+      0.24178999999999995,
+      0.9770650000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-622",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-622.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.5957,
+      0.55148,
+      0.24569,
+      0.89705
+    ],
+    "repaired": [
+      0.5957,
+      0.5514775000000001,
+      0.24568999999999996,
+      0.8970450000000001
+    ],
+    "max_violation": 5.000000000032756e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-623",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-623.txt",
+    "line": 8,
+    "class_id": 5,
+    "orig": [
+      0.52538,
+      0.52287,
+      0.45589,
+      0.95427
+    ],
+    "repaired": [
+      0.52538,
+      0.5228675,
+      0.4558900000000001,
+      0.954265
+    ],
+    "max_violation": 4.999999999810711e-06
+  },
+  {
+    "sample_id": "val/ultralytics-ppe-nov2026-624",
+    "source": "dataset/raw/construction-ppe/construction-ppe/labels/val/ultralytics-ppe-nov2026-624.txt",
+    "line": 7,
+    "class_id": 5,
+    "orig": [
+      0.59959,
+      0.57999,
+      0.66487,
+      0.84003
+    ],
+    "repaired": [
+      0.5995899999999998,
+      0.5799875,
+      0.6648699999999999,
+      0.840025
+    ],
+    "max_violation": 5.000000000032756e-06
+  }
+]

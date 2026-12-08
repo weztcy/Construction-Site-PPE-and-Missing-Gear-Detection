@@ -1,0 +1,2 @@
+file,status,error,json_output,overlay_output,detection_count
+dataset/raw/construction-ppe/construction-ppe/images/val/source-00f1fbfd9c8193a3c5a071512cf8c0a7.jpg,ok,,outputs/artifacts/predictions/empty_pred_test/json/source-00f1fbfd9c8193a3c5a071512cf8c0a7.json,outputs/artifacts/predictions/empty_pred_test/overlays/source-00f1fbfd9c8193a3c5a071512cf8c0a7_overlay.png,0

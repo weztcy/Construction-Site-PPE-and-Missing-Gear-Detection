@@ -1,0 +1,7 @@
+{
+  "status": "error",
+  "error_type": "path_not_found",
+  "message": "Input path does not exist: outputs/artifacts/predictions/_test_inputs/does_not_exist.jpg",
+  "input_path": "outputs/artifacts/predictions/_test_inputs/does_not_exist.jpg",
+  "results": []
+}

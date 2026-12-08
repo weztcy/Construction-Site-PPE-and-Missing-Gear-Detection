@@ -1,0 +1,6034 @@
+{
+  "top_correct": [
+    {
+      "image_id": "val__ultralytics-ppe-nov2026-024",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__ultralytics-ppe-nov2026-024.jpg",
+      "width": 1360,
+      "height": 2048,
+      "gt_count": 61,
+      "pred_count": 59,
+      "tp": 52,
+      "fp": 7,
+      "fn": 9,
+      "missed_boxes": [
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            723.6355999999998,
+            149.77023999999997,
+            747.8572,
+            176.68096
+          ],
+          "area_norm": 0.0002340234
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            822.5008,
+            758.2208,
+            860.1728,
+            791.8694399999999
+          ],
+          "area_norm": 0.000455111
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            85.68,
+            4.096,
+            104.72000000000001,
+            26.624
+          ],
+          "area_norm": 0.000154
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            672.4928,
+            16.49664,
+            699.3935999999999,
+            47.44192
+          ],
+          "area_norm": 0.0002988758
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            559.9324,
+            43.86816,
+            589.5668,
+            81.55136
+          ],
+          "area_norm": 0.000400936
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            656.5604,
+            119.86944000000001,
+            686.1948,
+            137.40032000000002
+          ],
+          "area_norm": 0.0001865224
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            678.6399999999999,
+            0.0,
+            718.0799999999999,
+            124.928
+          ],
+          "area_norm": 0.001769
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            731.6800000000001,
+            45.056,
+            784.7199999999999,
+            143.36
+          ],
+          "area_norm": 0.001872
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            790.16,
+            71.68,
+            926.1600000000001,
+            204.8
+          ],
+          "area_norm": 0.006500000000000001
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.8477593660354614,
+          "xyxy": [
+            556.2579956054688,
+            365.9849548339844,
+            609.1760864257812,
+            430.83111572265625
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.32376164197921753,
+          "xyxy": [
+            632.3866577148438,
+            141.97198486328125,
+            661.319580078125,
+            169.1105194091797
+          ],
+          "best_same_class_iou": 0.2540766443555246,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.39429184794425964,
+          "xyxy": [
+            576.8619384765625,
+            39.242156982421875,
+            660.7205200195312,
+            184.51358032226562
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.4606694281101227,
+          "xyxy": [
+            504.26898193359375,
+            16.495769500732422,
+            658.170654296875,
+            313.6339416503906
+          ],
+          "best_same_class_iou": 0.5709052458962091,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.8295050859451294,
+          "xyxy": [
+            741.6859741210938,
+            73.55036163330078,
+            838.1949462890625,
+            210.68389892578125
+          ],
+          "best_same_class_iou": 0.2518365743998046,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.33159682154655457,
+          "xyxy": [
+            9.282986640930176,
+            14.67150592803955,
+            34.51399612426758,
+            61.42696762084961
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.28929463028907776,
+          "xyxy": [
+            496.7251892089844,
+            44.31562805175781,
+            661.1461181640625,
+            207.40261840820312
+          ],
+          "best_same_class_iou": 0.38759777163591974,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__ultralytics-ppe-nov2026-022",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__ultralytics-ppe-nov2026-022.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 59,
+      "pred_count": 54,
+      "tp": 45,
+      "fp": 9,
+      "fn": 14,
+      "missed_boxes": [
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1593.11872,
+            532.236,
+            1638.87104,
+            592.756
+          ],
+          "area_norm": 0.00099413
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1623.9104,
+            539.6412,
+            1714.00192,
+            624.4372000000001
+          ],
+          "area_norm": 0.0027427765000000003
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            691.93728,
+            574.1036,
+            720.15872,
+            621.2275999999999
+          ],
+          "area_norm": 0.000477477
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            871.936,
+            468.66959999999995,
+            900.1574400000001,
+            496.93039999999996
+          ],
+          "area_norm": 0.0002863484
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            915.05664,
+            476.2924,
+            950.0160000000001,
+            507.23240000000004
+          ],
+          "area_norm": 0.00038834249999999997
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1363.9782400000001,
+            680.4692,
+            1441.98656,
+            710.1036
+          ],
+          "area_norm": 0.0008299811
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            1353.1648,
+            383.84639999999996,
+            1394.88256,
+            490.11679999999996
+          ],
+          "area_norm": 0.0015917118
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1358.86848,
+            384.93440000000004,
+            1395.15904,
+            418.55359999999996
+          ],
+          "area_norm": 0.0004380384
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            1438.70976,
+            324.8224,
+            1507.3382399999998,
+            363.8544
+          ],
+          "area_norm": 0.0009617369999999999
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            501.95455999999996,
+            371.586,
+            565.13536,
+            418.7099999999999
+          ],
+          "area_norm": 0.0010689525
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            1656.7296,
+            357.3264,
+            1713.2544,
+            401.7168
+          ],
+          "area_norm": 0.000900864
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            700.70272,
+            328.406,
+            738.3859199999999,
+            376.83560000000006
+          ],
+          "area_norm": 0.000655224
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1005.568,
+            462.4,
+            1028.096,
+            489.59999999999997
+          ],
+          "area_norm": 0.00021999999999999998
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1359.872,
+            425.68,
+            1386.4959999999999,
+            524.9599999999999
+          ],
+          "area_norm": 0.0009489999999999999
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.8098264932632446,
+          "xyxy": [
+            1651.974609375,
+            561.26611328125,
+            1712.4505615234375,
+            623.4591064453125
+          ],
+          "best_same_class_iou": 0.4923397410342787,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.6292492747306824,
+          "xyxy": [
+            1617.6728515625,
+            538.3043823242188,
+            1674.038818359375,
+            610.3131103515625
+          ],
+          "best_same_class_iou": 0.43438663975852604,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.33015793561935425,
+          "xyxy": [
+            1700.006591796875,
+            547.555419921875,
+            1736.053466796875,
+            587.1663208007812
+          ],
+          "best_same_class_iou": 0.06512101865398984,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.2638806998729706,
+          "xyxy": [
+            944.5491943359375,
+            369.4118957519531,
+            1023.9959716796875,
+            497.2737121582031
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.44782036542892456,
+          "xyxy": [
+            864.4514770507812,
+            344.923095703125,
+            958.2744140625,
+            499.2697448730469
+          ],
+          "best_same_class_iou": 0.47702061560673376,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.41382449865341187,
+          "xyxy": [
+            438.5851135253906,
+            310.76507568359375,
+            688.2634887695312,
+            800.4966430664062
+          ],
+          "best_same_class_iou": 0.505187850689993,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.36822399497032166,
+          "xyxy": [
+            952.2100830078125,
+            327.4336853027344,
+            1012.6199951171875,
+            538.9745483398438
+          ],
+          "best_same_class_iou": 0.7222593477543573,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.29120203852653503,
+          "xyxy": [
+            895.046142578125,
+            385.3058776855469,
+            980.3721923828125,
+            505.72833251953125
+          ],
+          "best_same_class_iou": 0.5520483287928691,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.26015132665634155,
+          "xyxy": [
+            1422.491455078125,
+            320.9580383300781,
+            1561.763671875,
+            716.2420043945312
+          ],
+          "best_same_class_iou": 0.6172678342316226,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__ultralytics-ppe-nov2026-050",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__ultralytics-ppe-nov2026-050.jpg",
+      "width": 1152,
+      "height": 2048,
+      "gt_count": 28,
+      "pred_count": 28,
+      "tp": 26,
+      "fp": 2,
+      "fn": 2,
+      "missed_boxes": [
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            617.472,
+            815.1039999999999,
+            710.784,
+            882.688
+          ],
+          "area_norm": 0.002673
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            536.832,
+            385.024,
+            566.784,
+            430.08000000000004
+          ],
+          "area_norm": 0.0005719999999999999
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.7942296266555786,
+          "xyxy": [
+            581.1724243164062,
+            812.4224243164062,
+            717.4631958007812,
+            916.8435668945312
+          ],
+          "best_same_class_iou": 0.4431252517802194,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.4057110846042633,
+          "xyxy": [
+            577.8145751953125,
+            809.5182495117188,
+            748.8402099609375,
+            951.2466430664062
+          ],
+          "best_same_class_iou": 0.5620950684744791,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-af866a11bbf9d7013ede2dedda277e6f",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-af866a11bbf9d7013ede2dedda277e6f.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 32,
+      "pred_count": 27,
+      "tp": 24,
+      "fp": 3,
+      "fn": 8,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1379.2256,
+            270.13,
+            1404.8256,
+            290.2988
+          ],
+          "area_norm": 0.000185375
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            948.80768,
+            562.054,
+            997.2838399999999,
+            619.9492
+          ],
+          "area_norm": 0.0010076319
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1345.536,
+            331.84,
+            1382.4,
+            359.04
+          ],
+          "area_norm": 0.00035999999999999997
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1376.256,
+            353.6,
+            1411.072,
+            374.00000000000006
+          ],
+          "area_norm": 0.000255
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            769.2390399999999,
+            1162.7728,
+            790.80448,
+            1262.3791999999999
+          ],
+          "area_norm": 0.0007712172
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1021.696,
+            664.7816,
+            1082.25536,
+            750.9512000000001
+          ],
+          "area_norm": 0.0018735552
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1359.872,
+            408.0,
+            1388.544,
+            432.48
+          ],
+          "area_norm": 0.000252
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1293.8649599999999,
+            629.6052000000001,
+            1470.11584,
+            824.7244000000001
+          ],
+          "area_norm": 0.012347028199999999
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.5169165134429932,
+          "xyxy": [
+            960.2755737304688,
+            564.3114624023438,
+            994.7969360351562,
+            600.7987060546875
+          ],
+          "best_same_class_iou": 0.44880554480550455,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.7174586057662964,
+          "xyxy": [
+            1298.010498046875,
+            634.100830078125,
+            1445.972412109375,
+            829.6552734375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_goggle",
+          "confidence": 0.34404927492141724,
+          "xyxy": [
+            1363.127685546875,
+            617.8580932617188,
+            1421.5006103515625,
+            643.0382080078125
+          ],
+          "reason": "no_gt_of_class"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-5fd28e2e77938704bc78db0ee3ed95c5",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-5fd28e2e77938704bc78db0ee3ed95c5.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 32,
+      "pred_count": 32,
+      "tp": 24,
+      "fp": 8,
+      "fn": 8,
+      "missed_boxes": [
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1417.2160000000001,
+            1109.76,
+            1439.744,
+            1128.8
+          ],
+          "area_norm": 0.000154
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            821.248,
+            999.6,
+            839.6800000000001,
+            1021.36
+          ],
+          "area_norm": 0.000144
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            845.824,
+            1003.6800000000002,
+            870.4,
+            1024.08
+          ],
+          "area_norm": 0.00017999999999999998
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            499.712,
+            826.88,
+            518.144,
+            843.2
+          ],
+          "area_norm": 0.000108
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            518.144,
+            825.5200000000001,
+            534.528,
+            843.2
+          ],
+          "area_norm": 0.000104
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1386.496,
+            1024.08,
+            1402.88,
+            1043.1200000000001
+          ],
+          "area_norm": 0.000112
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1792.0,
+            1068.96,
+            1816.576,
+            1096.16
+          ],
+          "area_norm": 0.00024
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1816.576,
+            1056.72,
+            1843.1999999999998,
+            1086.64
+          ],
+          "area_norm": 0.00028599999999999996
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.39511638879776,
+          "xyxy": [
+            1797.5380859375,
+            868.4818725585938,
+            1822.0115966796875,
+            917.6431884765625
+          ],
+          "best_same_class_iou": 0.30801567882911923,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.2949373126029968,
+          "xyxy": [
+            1799.15869140625,
+            884.6994018554688,
+            1829.1177978515625,
+            920.2664184570312
+          ],
+          "best_same_class_iou": 0.6037063394729798,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.2521527111530304,
+          "xyxy": [
+            1054.6158447265625,
+            764.2774047851562,
+            1077.619140625,
+            786.5703125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.5727034211158752,
+          "xyxy": [
+            1032.169189453125,
+            770.7274169921875,
+            1098.3939208984375,
+            842.3134155273438
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.30320224165916443,
+          "xyxy": [
+            1818.0897216796875,
+            1068.5679931640625,
+            1841.8563232421875,
+            1086.2528076171875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.2664816081523895,
+          "xyxy": [
+            1778.8839111328125,
+            1078.490234375,
+            1814.7464599609375,
+            1098.694091796875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.5655696392059326,
+          "xyxy": [
+            1031.178466796875,
+            762.9656982421875,
+            1099.2440185546875,
+            868.9349365234375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_gloves",
+          "confidence": 0.25804030895233154,
+          "xyxy": [
+            540.8455200195312,
+            756.7378540039062,
+            559.1666259765625,
+            780.2772216796875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__ultralytics-ppe-nov2026-048",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__ultralytics-ppe-nov2026-048.jpg",
+      "width": 2048,
+      "height": 1152,
+      "gt_count": 25,
+      "pred_count": 25,
+      "tp": 23,
+      "fp": 2,
+      "fn": 2,
+      "missed_boxes": [
+        {
+          "class_name": "Person",
+          "xyxy": [
+            190.464,
+            192.384,
+            344.064,
+            461.95199999999994
+          ],
+          "area_norm": 0.01755
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            268.288,
+            191.232,
+            331.77599999999995,
+            270.72
+          ],
+          "area_norm": 0.0021390000000000003
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.3280690908432007,
+          "xyxy": [
+            433.8762512207031,
+            706.72216796875,
+            517.5982666015625,
+            752.3268432617188
+          ],
+          "best_same_class_iou": 0.0722826659692049,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "goggles",
+          "confidence": 0.3107621967792511,
+          "xyxy": [
+            1357.6175537109375,
+            303.81243896484375,
+            1439.5992431640625,
+            367.60693359375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-1bf1b490d2ff04f9db9bb55f74db9bd5",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-1bf1b490d2ff04f9db9bb55f74db9bd5.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 27,
+      "pred_count": 24,
+      "tp": 23,
+      "fp": 1,
+      "fn": 4,
+      "missed_boxes": [
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            740.77184,
+            620.5204,
+            764.30336,
+            654.5068
+          ],
+          "area_norm": 0.0002871351
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            659.8144,
+            619.1672,
+            687.19616,
+            654.4728
+          ],
+          "area_norm": 0.00034708520000000003
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1171.97824,
+            743.5052,
+            1205.9135999999999,
+            795.7428
+          ],
+          "area_norm": 0.0006364537000000001
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1241.088,
+            761.5999999999999,
+            1277.952,
+            807.8399999999999
+          ],
+          "area_norm": 0.000612
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.7116243243217468,
+          "xyxy": [
+            1162.6058349609375,
+            747.2526245117188,
+            1187.1954345703125,
+            797.46875
+          ],
+          "best_same_class_iou": 0.32511482919069423,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-c2db5b6bf60550cfcd7f562460c9e273",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-c2db5b6bf60550cfcd7f562460c9e273.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 38,
+      "pred_count": 30,
+      "tp": 23,
+      "fp": 7,
+      "fn": 15,
+      "missed_boxes": [
+        {
+          "class_name": "Person",
+          "xyxy": [
+            884.6336,
+            538.2744,
+            938.4550399999999,
+            633.7736000000001
+          ],
+          "area_norm": 0.0018453816000000003
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1629.0816000000002,
+            658.4644,
+            1654.10816,
+            680.8092
+          ],
+          "area_norm": 0.00020077460000000001
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1085.67552,
+            371.05559999999997,
+            1102.6534399999998,
+            382.6292
+          ],
+          "area_norm": 7.054790000000001e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1366.79424,
+            396.0796,
+            1381.9904,
+            413.0116
+          ],
+          "area_norm": 9.2379e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            905.44128,
+            537.0300000000001,
+            926.8224,
+            557.5796
+          ],
+          "area_norm": 0.0001577484
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            338.01216,
+            363.05199999999996,
+            351.42656,
+            377.3048
+          ],
+          "area_norm": 6.8644e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            296.96,
+            259.76,
+            309.248,
+            270.64
+          ],
+          "area_norm": 4.8e-05
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            313.344,
+            631.04,
+            327.68,
+            652.8
+          ],
+          "area_norm": 0.000112
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            888.832,
+            1082.56,
+            919.552,
+            1107.04
+          ],
+          "area_norm": 0.00026999999999999995
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            337.92,
+            700.4,
+            354.30400000000003,
+            714.0
+          ],
+          "area_norm": 8e-05
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            354.304,
+            697.6800000000001,
+            368.64,
+            709.9199999999998
+          ],
+          "area_norm": 6.3e-05
+        },
+        {
+          "class_name": "forklift",
+          "xyxy": [
+            796.07808,
+            144.67680000000001,
+            1009.9302399999999,
+            709.9744
+          ],
+          "area_norm": 0.0434032172
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            329.728,
+            377.3048,
+            361.22624,
+            412.4744
+          ],
+          "area_norm": 0.0003977268
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            573.62432,
+            653.1944,
+            614.2156799999999,
+            702.372
+          ],
+          "area_norm": 0.0007166912
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            904.28416,
+            556.9812,
+            931.3792,
+            596.2715999999999
+          ],
+          "area_norm": 0.0003822147
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.5251959562301636,
+          "xyxy": [
+            1629.245361328125,
+            659.60693359375,
+            1655.807373046875,
+            683.4635009765625
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.35479408502578735,
+          "xyxy": [
+            1366.3660888671875,
+            396.3481140136719,
+            1379.732177734375,
+            410.96881103515625
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.3459964096546173,
+          "xyxy": [
+            576.5974731445312,
+            644.7531127929688,
+            612.205322265625,
+            699.8687133789062
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.327176034450531,
+          "xyxy": [
+            1352.4967041015625,
+            492.15045166015625,
+            1374.670166015625,
+            507.98931884765625
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.3830142617225647,
+          "xyxy": [
+            1380.7159423828125,
+            234.88290405273438,
+            1404.064453125,
+            285.4066162109375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.2883473038673401,
+          "xyxy": [
+            185.62217712402344,
+            159.61094665527344,
+            203.11065673828125,
+            192.39920043945312
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "forklift",
+          "confidence": 0.9255992770195007,
+          "xyxy": [
+            796.9093017578125,
+            470.0560302734375,
+            1009.4746704101562,
+            709.2372436523438
+          ],
+          "best_same_class_iou": 0.4205608020196821,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-17e8cd16e406c9f394f05f7ec1b33947",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-17e8cd16e406c9f394f05f7ec1b33947.jpg",
+      "width": 1536,
+      "height": 1024,
+      "gt_count": 23,
+      "pred_count": 24,
+      "tp": 22,
+      "fp": 2,
+      "fn": 1,
+      "missed_boxes": [
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            516.7641600000001,
+            351.89248000000003,
+            562.1222399999999,
+            362.01984
+          ],
+          "area_norm": 0.0002920517
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.33277881145477295,
+          "xyxy": [
+            559.9619140625,
+            546.7724609375,
+            603.6472778320312,
+            604.8197631835938
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_goggle",
+          "confidence": 0.48454585671424866,
+          "xyxy": [
+            507.54351806640625,
+            350.56689453125,
+            554.8042602539062,
+            367.6225280761719
+          ],
+          "best_same_class_iou": 0.43769290432846764,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-7d7efb1f8ffa163b8633ef84992a0bb7",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-7d7efb1f8ffa163b8633ef84992a0bb7.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 26,
+      "pred_count": 26,
+      "tp": 22,
+      "fp": 4,
+      "fn": 4,
+      "missed_boxes": [
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            694.2719999999999,
+            845.92,
+            774.144,
+            913.9200000000001
+          ],
+          "area_norm": 0.0019500000000000001
+        },
+        {
+          "class_name": "goggles",
+          "xyxy": [
+            607.65184,
+            617.9024000000001,
+            688.3635200000001,
+            717.5088000000001
+          ],
+          "area_norm": 0.0028863884
+        },
+        {
+          "class_name": "goggles",
+          "xyxy": [
+            983.2652800000001,
+            471.6616,
+            1066.7008,
+            549.7256
+          ],
+          "area_norm": 0.002338476
+        },
+        {
+          "class_name": "goggles",
+          "xyxy": [
+            343.59295999999995,
+            284.0156,
+            428.3392,
+            341.9108
+          ],
+          "area_norm": 0.0017615465999999999
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.6634096503257751,
+          "xyxy": [
+            923.2070922851562,
+            644.7839965820312,
+            981.9297485351562,
+            713.35498046875
+          ],
+          "best_same_class_iou": 0.5253561781579452,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.2731432318687439,
+          "xyxy": [
+            641.0852661132812,
+            771.3741455078125,
+            722.6480102539062,
+            830.4337158203125
+          ],
+          "best_same_class_iou": 0.3987962750412283,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.7961488366127014,
+          "xyxy": [
+            1113.2373046875,
+            875.5046997070312,
+            1246.9935302734375,
+            1048.249267578125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.6487265229225159,
+          "xyxy": [
+            929.204345703125,
+            865.1380004882812,
+            1007.6818237304688,
+            910.5182495117188
+          ],
+          "best_same_class_iou": 0.3664772064796711,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    }
+  ],
+  "top_missed_fn": [
+    {
+      "image_id": "val__source-560a65e44fe956bc3c118c607d5f8c05",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-560a65e44fe956bc3c118c607d5f8c05.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 37,
+      "pred_count": 26,
+      "tp": 15,
+      "fp": 11,
+      "fn": 22,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            861.5833600000001,
+            1072.3804,
+            876.3904,
+            1087.1908
+          ],
+          "area_norm": 7.87347e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1028.62848,
+            989.2912000000001,
+            1040.26112,
+            1000.0624
+          ],
+          "area_norm": 4.49856e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1303.7977600000002,
+            953.5572000000001,
+            1315.4304,
+            967.6875999999999
+          ],
+          "area_norm": 5.9015200000000004e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1435.89376,
+            910.35,
+            1443.38944,
+            918.6324
+          ],
+          "area_norm": 2.22894e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1205.73952,
+            944.3976000000001,
+            1217.37216,
+            955.1688
+          ],
+          "area_norm": 4.49856e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            562.37056,
+            976.8404,
+            570.70592,
+            985.1228
+          ],
+          "area_norm": 2.47863e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            614.4,
+            1049.92,
+            628.736,
+            1062.1599999999999
+          ],
+          "area_norm": 6.3e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            403.456,
+            1011.8400000000001,
+            417.79200000000003,
+            1024.08
+          ],
+          "area_norm": 6.3e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            948.224,
+            892.1600000000001,
+            962.5600000000001,
+            903.0400000000001
+          ],
+          "area_norm": 5.6e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1087.488,
+            874.48,
+            1097.7279999999998,
+            883.9999999999999
+          ],
+          "area_norm": 3.5000000000000004e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1161.2160000000001,
+            881.28,
+            1171.456,
+            890.7999999999998
+          ],
+          "area_norm": 3.5000000000000004e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1300.23424,
+            969.2788,
+            1318.42048,
+            990.9436000000001
+          ],
+          "area_norm": 0.00014145840000000001
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1436.9689600000002,
+            919.0948,
+            1448.13056,
+            940.5147999999999
+          ],
+          "area_norm": 8.58375e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1157.40672,
+            892.3844,
+            1164.8204799999999,
+            908.8267999999999
+          ],
+          "area_norm": 4.37658e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1090.93888,
+            889.9296,
+            1096.6528,
+            903.0672000000001
+          ],
+          "area_norm": 2.69514e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1202.176,
+            960.16,
+            1222.656,
+            984.64
+          ],
+          "area_norm": 0.00017999999999999998
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            612.352,
+            1062.16,
+            628.736,
+            1082.56
+          ],
+          "area_norm": 0.00012
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            403.456,
+            1028.16,
+            421.88800000000003,
+            1064.8799999999999
+          ],
+          "area_norm": 0.00024299999999999997
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            401.96096,
+            1008.9364,
+            422.11328000000003,
+            1078.9084
+          ],
+          "area_norm": 0.000506268
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            1216.5120000000002,
+            1002.3199999999999,
+            1243.136,
+            1029.52
+          ],
+          "area_norm": 0.00026
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1025.36192,
+            1000.9328000000002,
+            1041.11104,
+            1022.5296
+          ],
+          "area_norm": 0.0001221172
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            946.176,
+            903.0400000000001,
+            966.6560000000001,
+            923.4399999999999
+          ],
+          "area_norm": 0.00015
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "Person",
+          "confidence": 0.5369434356689453,
+          "xyxy": [
+            751.350341796875,
+            980.4424438476562,
+            764.3023071289062,
+            1016.3333129882812
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.5284343361854553,
+          "xyxy": [
+            1252.941162109375,
+            940.4672241210938,
+            1272.721435546875,
+            1005.425537109375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.3545059561729431,
+          "xyxy": [
+            922.890625,
+            884.3136596679688,
+            937.1344604492188,
+            925.0625610351562
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.33776551485061646,
+          "xyxy": [
+            1156.2919921875,
+            880.8472900390625,
+            1179.9080810546875,
+            924.9395141601562
+          ],
+          "best_same_class_iou": 0.3794548755678547,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.3298770487308502,
+          "xyxy": [
+            846.4863891601562,
+            513.3284912109375,
+            865.934814453125,
+            556.1393432617188
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.32941868901252747,
+          "xyxy": [
+            946.49951171875,
+            888.966796875,
+            958.843017578125,
+            925.6862182617188
+          ],
+          "best_same_class_iou": 0.4081359192602817,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.32851743698120117,
+          "xyxy": [
+            924.5722045898438,
+            886.5521240234375,
+            945.4180297851562,
+            926.4891357421875
+          ],
+          "best_same_class_iou": 0.08641124974497039,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.32362136244773865,
+          "xyxy": [
+            953.4329833984375,
+            889.6124267578125,
+            976.3095703125,
+            926.7098999023438
+          ],
+          "best_same_class_iou": 0.47567658238067667,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.3107827305793762,
+          "xyxy": [
+            548.3853149414062,
+            412.2939453125,
+            570.1727905273438,
+            461.56005859375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.29261472821235657,
+          "xyxy": [
+            942.1512451171875,
+            1067.634521484375,
+            957.4806518554688,
+            1095.369873046875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.2785069942474365,
+          "xyxy": [
+            1435.2940673828125,
+            910.06591796875,
+            1446.2646484375,
+            925.9596557617188
+          ],
+          "reason": "no_gt_of_class"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-485eb05877af0e242d34e297d390c7cd",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-485eb05877af0e242d34e297d390c7cd.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 39,
+      "pred_count": 22,
+      "tp": 18,
+      "fp": 4,
+      "fn": 21,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            644.02432,
+            431.188,
+            664.9344000000001,
+            454.71599999999995
+          ],
+          "area_norm": 0.000176633
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1249.0547199999999,
+            615.23,
+            1290.87488,
+            649.2164
+          ],
+          "area_norm": 0.0005102958
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            395.264,
+            564.4,
+            411.648,
+            595.68
+          ],
+          "area_norm": 0.000184
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            370.688,
+            583.4399999999999,
+            387.072,
+            602.48
+          ],
+          "area_norm": 0.000112
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            630.784,
+            480.08,
+            647.168,
+            504.56
+          ],
+          "area_norm": 0.000144
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            661.504,
+            467.84,
+            677.888,
+            496.4
+          ],
+          "area_norm": 0.00016800000000000002
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            727.04,
+            443.36,
+            743.424,
+            470.56000000000006
+          ],
+          "area_norm": 0.00016
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            743.424,
+            412.08,
+            759.808,
+            436.56
+          ],
+          "area_norm": 0.000144
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            442.368,
+            998.24,
+            477.184,
+            1028.16
+          ],
+          "area_norm": 0.000374
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            477.18399999999997,
+            977.8399999999999,
+            505.856,
+            1007.76
+          ],
+          "area_norm": 0.000308
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1230.848,
+            723.52,
+            1251.328,
+            748.0000000000001
+          ],
+          "area_norm": 0.00017999999999999998
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1267.712,
+            734.4000000000001,
+            1296.384,
+            756.1600000000001
+          ],
+          "area_norm": 0.000224
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1310.72,
+            912.5600000000001,
+            1331.2,
+            935.68
+          ],
+          "area_norm": 0.00017
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1341.44,
+            901.6800000000001,
+            1363.9679999999998,
+            923.44
+          ],
+          "area_norm": 0.000176
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            1703.41376,
+            523.8924000000001,
+            1836.63616,
+            640.186
+          ],
+          "area_norm": 0.0055624255
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            718.46912,
+            401.09800000000007,
+            782.51008,
+            479.4748
+          ],
+          "area_norm": 0.0018020901
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            354.05823999999996,
+            492.6056,
+            411.52512,
+            597.1352
+          ],
+          "area_norm": 0.0021566916
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1703.41376,
+            525.2252,
+            1836.63616,
+            640.2132
+          ],
+          "area_norm": 0.005499977499999999
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            679.936,
+            137.35999999999999,
+            696.32,
+            153.68
+          ],
+          "area_norm": 9.6e-05
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1718.2720000000002,
+            541.28,
+            1818.624,
+            629.68
+          ],
+          "area_norm": 0.0031850000000000003
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            673.792,
+            152.32,
+            696.32,
+            175.44
+          ],
+          "area_norm": 0.000187
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "vest",
+          "confidence": 0.4996738135814667,
+          "xyxy": [
+            1209.1617431640625,
+            1189.281494140625,
+            1307.39306640625,
+            1273.416015625
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.4743042290210724,
+          "xyxy": [
+            634.070068359375,
+            434.20550537109375,
+            667.5771484375,
+            478.66705322265625
+          ],
+          "best_same_class_iou": 0.36833804137342396,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.2634715139865875,
+          "xyxy": [
+            251.65965270996094,
+            710.6467895507812,
+            277.48907470703125,
+            729.9532470703125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "forklift",
+          "confidence": 0.4996955394744873,
+          "xyxy": [
+            1000.639404296875,
+            277.9098205566406,
+            1302.57373046875,
+            663.0839233398438
+          ],
+          "reason": "no_gt_of_class"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-53cbca61c77e1f22da4e9c5a1e6acdb7",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-53cbca61c77e1f22da4e9c5a1e6acdb7.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 31,
+      "pred_count": 19,
+      "tp": 13,
+      "fp": 6,
+      "fn": 18,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1191.02464,
+            754.5212,
+            1209.96864,
+            769.9028
+          ],
+          "area_norm": 0.0001046175
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            892.65152,
+            682.3256,
+            910.3667200000001,
+            698.8904000000001
+          ],
+          "area_norm": 0.000105357
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            188.416,
+            568.48,
+            202.752,
+            586.16
+          ],
+          "area_norm": 9.1e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            192.512,
+            617.44,
+            212.99200000000002,
+            639.2
+          ],
+          "area_norm": 0.00016
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            499.712,
+            587.52,
+            518.144,
+            610.64
+          ],
+          "area_norm": 0.000153
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            847.872,
+            684.08,
+            884.736,
+            747.9999999999999
+          ],
+          "area_norm": 0.000846
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            186.368,
+            560.3199999999999,
+            202.752,
+            592.96
+          ],
+          "area_norm": 0.000192
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            518.144,
+            569.84,
+            540.672,
+            620.16
+          ],
+          "area_norm": 0.00040699999999999997
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            261.56032,
+            817.3056,
+            287.63136000000003,
+            838.6032000000001
+          ],
+          "area_norm": 0.0001993518
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1415.91552,
+            785.3048,
+            1434.85952,
+            808.9688000000001
+          ],
+          "area_norm": 0.00016094999999999998
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            790.528,
+            647.36,
+            806.912,
+            660.96
+          ],
+          "area_norm": 8e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1079.296,
+            737.12,
+            1099.776,
+            754.8
+          ],
+          "area_norm": 0.00013
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            856.064,
+            684.08,
+            872.448,
+            700.4
+          ],
+          "area_norm": 9.6e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            198.656,
+            603.84,
+            208.89600000000002,
+            617.44
+          ],
+          "area_norm": 5e-05
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            540.672,
+            590.24,
+            557.056,
+            609.28
+          ],
+          "area_norm": 0.000112
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            280.60672,
+            831.4972,
+            322.03776000000005,
+            880.0627999999999
+          ],
+          "area_norm": 0.0007224133
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            849.92,
+            697.6800000000001,
+            884.736,
+            734.3999999999999
+          ],
+          "area_norm": 0.00045900000000000004
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            520.192,
+            583.4399999999999,
+            538.624,
+            610.64
+          ],
+          "area_norm": 0.00017999999999999998
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.29208964109420776,
+          "xyxy": [
+            265.80718994140625,
+            819.1482543945312,
+            288.25836181640625,
+            835.2598876953125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.5445920825004578,
+          "xyxy": [
+            283.38824462890625,
+            834.4420166015625,
+            318.3645324707031,
+            879.6580810546875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.43594396114349365,
+          "xyxy": [
+            269.6705017089844,
+            828.8694458007812,
+            312.75213623046875,
+            879.3397216796875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.37089481949806213,
+          "xyxy": [
+            176.80186462402344,
+            561.495849609375,
+            197.27529907226562,
+            601.9952392578125
+          ],
+          "best_same_class_iou": 0.33621365495377464,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.25398963689804077,
+          "xyxy": [
+            461.1024475097656,
+            552.168212890625,
+            479.596435546875,
+            603.3627319335938
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.25223758816719055,
+          "xyxy": [
+            880.0479736328125,
+            660.8838500976562,
+            907.4323120117188,
+            693.5332641601562
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-b08681d985288f3ddcc52556c4445bab",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-b08681d985288f3ddcc52556c4445bab.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 23,
+      "pred_count": 10,
+      "tp": 7,
+      "fp": 3,
+      "fn": 16,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            819.7632,
+            420.58000000000004,
+            841.3286400000001,
+            436.7096
+          ],
+          "area_norm": 0.0001248858
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            819.2,
+            471.91999999999996,
+            835.5840000000001,
+            503.2
+          ],
+          "area_norm": 0.000184
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1050.624,
+            488.24,
+            1064.9599999999998,
+            511.36
+          ],
+          "area_norm": 0.000119
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1093.632,
+            477.35999999999996,
+            1110.016,
+            499.12
+          ],
+          "area_norm": 0.000128
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1120.256,
+            446.08000000000004,
+            1132.544,
+            466.48
+          ],
+          "area_norm": 8.999999999999999e-05
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            806.912,
+            541.28,
+            835.5840000000001,
+            553.52
+          ],
+          "area_norm": 0.000126
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            888.832,
+            537.2,
+            915.456,
+            552.1600000000001
+          ],
+          "area_norm": 0.00014299999999999998
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            866.304,
+            537.2,
+            884.736,
+            550.8000000000001
+          ],
+          "area_norm": 8.999999999999999e-05
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1026.048,
+            539.9200000000001,
+            1042.432,
+            554.88
+          ],
+          "area_norm": 8.8e-05
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1048.576,
+            539.9200000000001,
+            1069.056,
+            554.88
+          ],
+          "area_norm": 0.00010999999999999999
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1087.488,
+            535.84,
+            1114.1119999999999,
+            553.52
+          ],
+          "area_norm": 0.000169
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1110.016,
+            535.84,
+            1126.4,
+            553.52
+          ],
+          "area_norm": 0.000104
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            805.57056,
+            448.5552,
+            840.5299200000001,
+            503.71680000000003
+          ],
+          "area_norm": 0.0006923591999999999
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            893.50144,
+            445.1416,
+            922.6649600000001,
+            498.8072000000001
+          ],
+          "area_norm": 0.0005619104
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1035.34592,
+            451.7036,
+            1068.0729600000002,
+            497.3316
+          ],
+          "area_norm": 0.0005361290000000001
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1094.07232,
+            432.8132,
+            1133.8239999999998,
+            486.84600000000006
+          ],
+          "area_norm": 0.0007711593
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "vest",
+          "confidence": 0.2873530089855194,
+          "xyxy": [
+            1093.2080078125,
+            424.83648681640625,
+            1132.68505859375,
+            486.07666015625
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.2772715091705322,
+          "xyxy": [
+            806.6784057617188,
+            448.3382568359375,
+            840.3140869140625,
+            499.2783203125
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.3935982584953308,
+          "xyxy": [
+            821.7171020507812,
+            422.16412353515625,
+            840.5202026367188,
+            441.0644226074219
+          ],
+          "reason": "no_gt_of_class"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-c2db5b6bf60550cfcd7f562460c9e273",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-c2db5b6bf60550cfcd7f562460c9e273.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 38,
+      "pred_count": 30,
+      "tp": 23,
+      "fp": 7,
+      "fn": 15,
+      "missed_boxes": [
+        {
+          "class_name": "Person",
+          "xyxy": [
+            884.6336,
+            538.2744,
+            938.4550399999999,
+            633.7736000000001
+          ],
+          "area_norm": 0.0018453816000000003
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1629.0816000000002,
+            658.4644,
+            1654.10816,
+            680.8092
+          ],
+          "area_norm": 0.00020077460000000001
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1085.67552,
+            371.05559999999997,
+            1102.6534399999998,
+            382.6292
+          ],
+          "area_norm": 7.054790000000001e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1366.79424,
+            396.0796,
+            1381.9904,
+            413.0116
+          ],
+          "area_norm": 9.2379e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            905.44128,
+            537.0300000000001,
+            926.8224,
+            557.5796
+          ],
+          "area_norm": 0.0001577484
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            338.01216,
+            363.05199999999996,
+            351.42656,
+            377.3048
+          ],
+          "area_norm": 6.8644e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            296.96,
+            259.76,
+            309.248,
+            270.64
+          ],
+          "area_norm": 4.8e-05
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            313.344,
+            631.04,
+            327.68,
+            652.8
+          ],
+          "area_norm": 0.000112
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            888.832,
+            1082.56,
+            919.552,
+            1107.04
+          ],
+          "area_norm": 0.00026999999999999995
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            337.92,
+            700.4,
+            354.30400000000003,
+            714.0
+          ],
+          "area_norm": 8e-05
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            354.304,
+            697.6800000000001,
+            368.64,
+            709.9199999999998
+          ],
+          "area_norm": 6.3e-05
+        },
+        {
+          "class_name": "forklift",
+          "xyxy": [
+            796.07808,
+            144.67680000000001,
+            1009.9302399999999,
+            709.9744
+          ],
+          "area_norm": 0.0434032172
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            329.728,
+            377.3048,
+            361.22624,
+            412.4744
+          ],
+          "area_norm": 0.0003977268
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            573.62432,
+            653.1944,
+            614.2156799999999,
+            702.372
+          ],
+          "area_norm": 0.0007166912
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            904.28416,
+            556.9812,
+            931.3792,
+            596.2715999999999
+          ],
+          "area_norm": 0.0003822147
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.5251959562301636,
+          "xyxy": [
+            1629.245361328125,
+            659.60693359375,
+            1655.807373046875,
+            683.4635009765625
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.35479408502578735,
+          "xyxy": [
+            1366.3660888671875,
+            396.3481140136719,
+            1379.732177734375,
+            410.96881103515625
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.3459964096546173,
+          "xyxy": [
+            576.5974731445312,
+            644.7531127929688,
+            612.205322265625,
+            699.8687133789062
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.327176034450531,
+          "xyxy": [
+            1352.4967041015625,
+            492.15045166015625,
+            1374.670166015625,
+            507.98931884765625
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.3830142617225647,
+          "xyxy": [
+            1380.7159423828125,
+            234.88290405273438,
+            1404.064453125,
+            285.4066162109375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.2883473038673401,
+          "xyxy": [
+            185.62217712402344,
+            159.61094665527344,
+            203.11065673828125,
+            192.39920043945312
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "forklift",
+          "confidence": 0.9255992770195007,
+          "xyxy": [
+            796.9093017578125,
+            470.0560302734375,
+            1009.4746704101562,
+            709.2372436523438
+          ],
+          "best_same_class_iou": 0.4205608020196821,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-ea0ae6faa6f33684ea285af1f6eae79c",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-ea0ae6faa6f33684ea285af1f6eae79c.jpg",
+      "width": 1264,
+      "height": 848,
+      "gt_count": 34,
+      "pred_count": 24,
+      "tp": 19,
+      "fp": 5,
+      "fn": 15,
+      "missed_boxes": [
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            656.56584,
+            427.69304,
+            672.8840799999999,
+            440.1501600000001
+          ],
+          "area_norm": 0.0001896479
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            632.63832,
+            435.33351999999996,
+            651.33288,
+            447.79064000000005
+          ],
+          "area_norm": 0.0002172651
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            620.16896,
+            495.71536000000003,
+            640.7721600000001,
+            517.76336
+          ],
+          "area_norm": 0.00042379999999999995
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            844.90184,
+            324.15648,
+            859.24824,
+            333.28096
+          ],
+          "area_norm": 0.00012212600000000002
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            820.48768,
+            326.56055999999995,
+            833.91136,
+            336.15144
+          ],
+          "area_norm": 0.00012011219999999999
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            585.2320000000001,
+            286.624,
+            596.6080000000001,
+            295.95200000000006
+          ],
+          "area_norm": 9.899999999999998e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            839.46664,
+            255.31160000000003,
+            855.5573599999999,
+            266.80199999999996
+          ],
+          "area_norm": 0.0001724915
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            591.0274400000001,
+            215.46408,
+            602.54248,
+            229.24408
+          ],
+          "area_norm": 0.00014803750000000001
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            482.14016,
+            568.1345600000001,
+            514.37216,
+            601.0878399999999
+          ],
+          "area_norm": 0.00099093
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            867.99512,
+            555.9445599999999,
+            893.1108,
+            574.15112
+          ],
+          "area_norm": 0.00042660889999999996
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            1035.5636,
+            381.04456,
+            1049.3285600000002,
+            390.36408000000006
+          ],
+          "area_norm": 0.0001196811
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            840.25032,
+            611.0688,
+            850.9563999999999,
+            621.82144
+          ],
+          "area_norm": 0.00010739960000000001
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            434.816,
+            616.4960000000001,
+            452.512,
+            639.392
+          ],
+          "area_norm": 0.000378
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            449.984,
+            586.816,
+            480.32,
+            609.712
+          ],
+          "area_norm": 0.000648
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            822.864,
+            267.12,
+            858.2560000000001,
+            307.824
+          ],
+          "area_norm": 0.0013440000000000001
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.5224891304969788,
+          "xyxy": [
+            840.7434692382812,
+            254.7482147216797,
+            853.4910888671875,
+            266.36663818359375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.2685176730155945,
+          "xyxy": [
+            590.1920166015625,
+            215.9761962890625,
+            601.5223999023438,
+            228.685302734375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.3581717312335968,
+          "xyxy": [
+            823.7901000976562,
+            262.4475402832031,
+            853.617431640625,
+            318.3223571777344
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.3417324423789978,
+          "xyxy": [
+            590.0712280273438,
+            285.36279296875,
+            602.6395874023438,
+            296.2343444824219
+          ],
+          "best_same_class_iou": 0.3354368922149262,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.5398726463317871,
+          "xyxy": [
+            882.701904296875,
+            686.1276245117188,
+            905.2607421875,
+            710.6788330078125
+          ],
+          "best_same_class_iou": 0.6900310834939712,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-223442b1ecf2d156710f2b828bb05db2",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-223442b1ecf2d156710f2b828bb05db2.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 31,
+      "pred_count": 19,
+      "tp": 16,
+      "fp": 3,
+      "fn": 15,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1025.2288,
+            608.4707999999999,
+            1042.75968,
+            634.0524
+          ],
+          "area_norm": 0.0001610136
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1210.368,
+            542.64,
+            1230.848,
+            561.6800000000001
+          ],
+          "area_norm": 0.00014000000000000001
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1150.9759999999999,
+            531.76,
+            1171.456,
+            550.8000000000001
+          ],
+          "area_norm": 0.00014000000000000001
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1091.584,
+            508.64,
+            1103.872,
+            522.24
+          ],
+          "area_norm": 6e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1153.18784,
+            531.3044,
+            1170.7187199999998,
+            567.6572
+          ],
+          "area_norm": 0.0002288088
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1089.536,
+            519.52,
+            1105.92,
+            535.84
+          ],
+          "area_norm": 9.6e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1138.688,
+            544.0,
+            1155.0720000000001,
+            563.04
+          ],
+          "area_norm": 0.000112
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1050.624,
+            541.28,
+            1069.0559999999998,
+            557.6
+          ],
+          "area_norm": 0.000108
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1130.496,
+            523.6,
+            1142.784,
+            533.12
+          ],
+          "area_norm": 4.2000000000000004e-05
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1142.784,
+            535.84,
+            1155.0720000000001,
+            544.0
+          ],
+          "area_norm": 3.6e-05
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            843.776,
+            879.9200000000001,
+            868.352,
+            901.6800000000001
+          ],
+          "area_norm": 0.000192
+        },
+        {
+          "class_name": "forklift",
+          "xyxy": [
+            950.7328,
+            573.818,
+            1028.53632,
+            675.1788
+          ],
+          "area_norm": 0.0028313947000000003
+        },
+        {
+          "class_name": "forklift",
+          "xyxy": [
+            1030.8812799999998,
+            520.8188,
+            1081.50784,
+            583.2564
+          ],
+          "area_norm": 0.0011348952
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1052.672,
+            556.24,
+            1075.1999999999998,
+            586.16
+          ],
+          "area_norm": 0.00024199999999999997
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1128.448,
+            533.12,
+            1146.8799999999999,
+            556.24
+          ],
+          "area_norm": 0.000153
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.41740158200263977,
+          "xyxy": [
+            1028.722412109375,
+            611.222412109375,
+            1044.6656494140625,
+            626.6113891601562
+          ],
+          "best_same_class_iou": 0.45211322744117866,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.5788713693618774,
+          "xyxy": [
+            839.8320922851562,
+            835.9307861328125,
+            920.3190307617188,
+            931.9736938476562
+          ],
+          "best_same_class_iou": 0.4547178090883495,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.2666637599468231,
+          "xyxy": [
+            1129.4273681640625,
+            526.185302734375,
+            1145.397216796875,
+            558.4988403320312
+          ],
+          "best_same_class_iou": 0.5614389067736029,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__ultralytics-ppe-nov2026-022",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__ultralytics-ppe-nov2026-022.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 59,
+      "pred_count": 54,
+      "tp": 45,
+      "fp": 9,
+      "fn": 14,
+      "missed_boxes": [
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1593.11872,
+            532.236,
+            1638.87104,
+            592.756
+          ],
+          "area_norm": 0.00099413
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1623.9104,
+            539.6412,
+            1714.00192,
+            624.4372000000001
+          ],
+          "area_norm": 0.0027427765000000003
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            691.93728,
+            574.1036,
+            720.15872,
+            621.2275999999999
+          ],
+          "area_norm": 0.000477477
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            871.936,
+            468.66959999999995,
+            900.1574400000001,
+            496.93039999999996
+          ],
+          "area_norm": 0.0002863484
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            915.05664,
+            476.2924,
+            950.0160000000001,
+            507.23240000000004
+          ],
+          "area_norm": 0.00038834249999999997
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1363.9782400000001,
+            680.4692,
+            1441.98656,
+            710.1036
+          ],
+          "area_norm": 0.0008299811
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            1353.1648,
+            383.84639999999996,
+            1394.88256,
+            490.11679999999996
+          ],
+          "area_norm": 0.0015917118
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1358.86848,
+            384.93440000000004,
+            1395.15904,
+            418.55359999999996
+          ],
+          "area_norm": 0.0004380384
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            1438.70976,
+            324.8224,
+            1507.3382399999998,
+            363.8544
+          ],
+          "area_norm": 0.0009617369999999999
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            501.95455999999996,
+            371.586,
+            565.13536,
+            418.7099999999999
+          ],
+          "area_norm": 0.0010689525
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            1656.7296,
+            357.3264,
+            1713.2544,
+            401.7168
+          ],
+          "area_norm": 0.000900864
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            700.70272,
+            328.406,
+            738.3859199999999,
+            376.83560000000006
+          ],
+          "area_norm": 0.000655224
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1005.568,
+            462.4,
+            1028.096,
+            489.59999999999997
+          ],
+          "area_norm": 0.00021999999999999998
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1359.872,
+            425.68,
+            1386.4959999999999,
+            524.9599999999999
+          ],
+          "area_norm": 0.0009489999999999999
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.8098264932632446,
+          "xyxy": [
+            1651.974609375,
+            561.26611328125,
+            1712.4505615234375,
+            623.4591064453125
+          ],
+          "best_same_class_iou": 0.4923397410342787,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.6292492747306824,
+          "xyxy": [
+            1617.6728515625,
+            538.3043823242188,
+            1674.038818359375,
+            610.3131103515625
+          ],
+          "best_same_class_iou": 0.43438663975852604,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.33015793561935425,
+          "xyxy": [
+            1700.006591796875,
+            547.555419921875,
+            1736.053466796875,
+            587.1663208007812
+          ],
+          "best_same_class_iou": 0.06512101865398984,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.2638806998729706,
+          "xyxy": [
+            944.5491943359375,
+            369.4118957519531,
+            1023.9959716796875,
+            497.2737121582031
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.44782036542892456,
+          "xyxy": [
+            864.4514770507812,
+            344.923095703125,
+            958.2744140625,
+            499.2697448730469
+          ],
+          "best_same_class_iou": 0.47702061560673376,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.41382449865341187,
+          "xyxy": [
+            438.5851135253906,
+            310.76507568359375,
+            688.2634887695312,
+            800.4966430664062
+          ],
+          "best_same_class_iou": 0.505187850689993,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.36822399497032166,
+          "xyxy": [
+            952.2100830078125,
+            327.4336853027344,
+            1012.6199951171875,
+            538.9745483398438
+          ],
+          "best_same_class_iou": 0.7222593477543573,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.29120203852653503,
+          "xyxy": [
+            895.046142578125,
+            385.3058776855469,
+            980.3721923828125,
+            505.72833251953125
+          ],
+          "best_same_class_iou": 0.5520483287928691,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.26015132665634155,
+          "xyxy": [
+            1422.491455078125,
+            320.9580383300781,
+            1561.763671875,
+            716.2420043945312
+          ],
+          "best_same_class_iou": 0.6172678342316226,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-93d9c238b1d6487376f089319bed5fc8",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-93d9c238b1d6487376f089319bed5fc8.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 33,
+      "pred_count": 22,
+      "tp": 19,
+      "fp": 3,
+      "fn": 14,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            32.34816,
+            323.7956,
+            53.913599999999995,
+            343.9644
+          ],
+          "area_norm": 0.0001561599
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            387.47136,
+            211.39840000000004,
+            409.03679999999997,
+            234.2464
+          ],
+          "area_norm": 0.00017690399999999997
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            440.32,
+            255.68,
+            464.896,
+            273.36
+          ],
+          "area_norm": 0.000156
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            421.888,
+            281.52,
+            442.368,
+            295.12
+          ],
+          "area_norm": 0.0001
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1581.056,
+            172.72,
+            1601.536,
+            191.76000000000002
+          ],
+          "area_norm": 0.00014000000000000001
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            137.21599999999998,
+            644.64,
+            153.6,
+            659.6
+          ],
+          "area_norm": 8.8e-05
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            514.048,
+            855.44,
+            534.528,
+            871.76
+          ],
+          "area_norm": 0.00012
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            913.408,
+            911.2,
+            929.792,
+            930.2400000000001
+          ],
+          "area_norm": 0.000112
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            933.888,
+            911.2,
+            954.368,
+            931.5999999999999
+          ],
+          "area_norm": 0.00015
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            733.184,
+            1022.72,
+            751.616,
+            1039.04
+          ],
+          "area_norm": 0.000108
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            753.664,
+            1020.0,
+            776.192,
+            1040.3999999999999
+          ],
+          "area_norm": 0.00016499999999999997
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            908.5952,
+            737.6096000000001,
+            935.5059200000001,
+            764.5104
+          ],
+          "area_norm": 0.0002599092
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            901.12,
+            867.6800000000001,
+            921.6,
+            893.5199999999999
+          ],
+          "area_norm": 0.00019
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1583.104,
+            191.76,
+            1622.0159999999998,
+            231.20000000000002
+          ],
+          "area_norm": 0.0005510000000000001
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.6874765157699585,
+          "xyxy": [
+            910.4407958984375,
+            736.8152465820312,
+            938.68896484375,
+            762.2683715820312
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.2526526153087616,
+          "xyxy": [
+            914.2901611328125,
+            911.8438110351562,
+            943.0568237304688,
+            933.1580810546875
+          ],
+          "best_same_class_iou": 0.44564334046282594,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.32752060890197754,
+          "xyxy": [
+            35.31256866455078,
+            321.7280578613281,
+            53.89313507080078,
+            341.7584533691406
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-56088ecf75821c1b93f4015a2bc0a071",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-56088ecf75821c1b93f4015a2bc0a071.jpg",
+      "width": 1536,
+      "height": 1024,
+      "gt_count": 33,
+      "pred_count": 28,
+      "tp": 20,
+      "fp": 8,
+      "fn": 13,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            417.76896000000005,
+            146.13504,
+            434.15808,
+            162.49856
+          ],
+          "area_norm": 0.00017050660000000003
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            764.4902400000001,
+            346.0352,
+            780.1728,
+            359.43936
+          ],
+          "area_norm": 0.0001336489
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            376.32,
+            858.112,
+            417.79200000000003,
+            886.784
+          ],
+          "area_norm": 0.000756
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            967.6800000000001,
+            283.64799999999997,
+            986.1120000000001,
+            299.008
+          ],
+          "area_norm": 0.00017999999999999998
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            968.2790399999999,
+            191.09376,
+            986.0044800000001,
+            210.17087999999998
+          ],
+          "area_norm": 0.00021499020000000001
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1152.55296,
+            372.33152,
+            1165.9776,
+            387.98848000000004
+          ],
+          "area_norm": 0.0001336346
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1119.52896,
+            362.81344,
+            1141.89312,
+            377.9072
+          ],
+          "area_norm": 0.0002146144
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            979.2230400000001,
+            245.98015999999998,
+            987.59424,
+            255.49312
+          ],
+          "area_norm": 5.0630499999999996e-05
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            347.136,
+            732.1600000000001,
+            371.71200000000005,
+            757.76
+          ],
+          "area_norm": 0.0004
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            353.28,
+            783.36,
+            390.144,
+            814.08
+          ],
+          "area_norm": 0.0007199999999999999
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1155.0720000000001,
+            697.344,
+            1175.04,
+            722.944
+          ],
+          "area_norm": 0.000325
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1060.92288,
+            753.8790399999999,
+            1077.312,
+            785.23392
+          ],
+          "area_norm": 0.0003267154
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1101.84192,
+            325.99039999999997,
+            1148.1830400000001,
+            373.66784
+          ],
+          "area_norm": 0.0014047151999999998
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.25585228204727173,
+          "xyxy": [
+            967.6207885742188,
+            184.89553833007812,
+            985.9378051757812,
+            202.53929138183594
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.2807449996471405,
+          "xyxy": [
+            361.88140869140625,
+            720.3914184570312,
+            410.8134460449219,
+            767.55078125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.25754034519195557,
+          "xyxy": [
+            769.5448608398438,
+            331.9132080078125,
+            787.7031860351562,
+            348.1281433105469
+          ],
+          "best_same_class_iou": 0.04611005930871491,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.6647088527679443,
+          "xyxy": [
+            1101.76953125,
+            317.12017822265625,
+            1154.1727294921875,
+            372.2774353027344
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.33503738045692444,
+          "xyxy": [
+            432.8161315917969,
+            228.80215454101562,
+            447.2215881347656,
+            243.2725067138672
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.6446217894554138,
+          "xyxy": [
+            941.3259887695312,
+            184.32757568359375,
+            1025.4012451171875,
+            298.124267578125
+          ],
+          "best_same_class_iou": 0.5797191740743456,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.2680380344390869,
+          "xyxy": [
+            967.5265502929688,
+            185.1498565673828,
+            985.4293212890625,
+            203.68789672851562
+          ],
+          "best_same_class_iou": 0.475713936680137,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.3200572729110718,
+          "xyxy": [
+            971.9929809570312,
+            286.0801696777344,
+            993.796875,
+            299.65478515625
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        }
+      ]
+    }
+  ],
+  "top_false_positive": [
+    {
+      "image_id": "val__source-560a65e44fe956bc3c118c607d5f8c05",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-560a65e44fe956bc3c118c607d5f8c05.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 37,
+      "pred_count": 26,
+      "tp": 15,
+      "fp": 11,
+      "fn": 22,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            861.5833600000001,
+            1072.3804,
+            876.3904,
+            1087.1908
+          ],
+          "area_norm": 7.87347e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1028.62848,
+            989.2912000000001,
+            1040.26112,
+            1000.0624
+          ],
+          "area_norm": 4.49856e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1303.7977600000002,
+            953.5572000000001,
+            1315.4304,
+            967.6875999999999
+          ],
+          "area_norm": 5.9015200000000004e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1435.89376,
+            910.35,
+            1443.38944,
+            918.6324
+          ],
+          "area_norm": 2.22894e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1205.73952,
+            944.3976000000001,
+            1217.37216,
+            955.1688
+          ],
+          "area_norm": 4.49856e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            562.37056,
+            976.8404,
+            570.70592,
+            985.1228
+          ],
+          "area_norm": 2.47863e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            614.4,
+            1049.92,
+            628.736,
+            1062.1599999999999
+          ],
+          "area_norm": 6.3e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            403.456,
+            1011.8400000000001,
+            417.79200000000003,
+            1024.08
+          ],
+          "area_norm": 6.3e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            948.224,
+            892.1600000000001,
+            962.5600000000001,
+            903.0400000000001
+          ],
+          "area_norm": 5.6e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1087.488,
+            874.48,
+            1097.7279999999998,
+            883.9999999999999
+          ],
+          "area_norm": 3.5000000000000004e-05
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            1161.2160000000001,
+            881.28,
+            1171.456,
+            890.7999999999998
+          ],
+          "area_norm": 3.5000000000000004e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1300.23424,
+            969.2788,
+            1318.42048,
+            990.9436000000001
+          ],
+          "area_norm": 0.00014145840000000001
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1436.9689600000002,
+            919.0948,
+            1448.13056,
+            940.5147999999999
+          ],
+          "area_norm": 8.58375e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1157.40672,
+            892.3844,
+            1164.8204799999999,
+            908.8267999999999
+          ],
+          "area_norm": 4.37658e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1090.93888,
+            889.9296,
+            1096.6528,
+            903.0672000000001
+          ],
+          "area_norm": 2.69514e-05
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            1202.176,
+            960.16,
+            1222.656,
+            984.64
+          ],
+          "area_norm": 0.00017999999999999998
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            612.352,
+            1062.16,
+            628.736,
+            1082.56
+          ],
+          "area_norm": 0.00012
+        },
+        {
+          "class_name": "vest",
+          "xyxy": [
+            403.456,
+            1028.16,
+            421.88800000000003,
+            1064.8799999999999
+          ],
+          "area_norm": 0.00024299999999999997
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            401.96096,
+            1008.9364,
+            422.11328000000003,
+            1078.9084
+          ],
+          "area_norm": 0.000506268
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            1216.5120000000002,
+            1002.3199999999999,
+            1243.136,
+            1029.52
+          ],
+          "area_norm": 0.00026
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1025.36192,
+            1000.9328000000002,
+            1041.11104,
+            1022.5296
+          ],
+          "area_norm": 0.0001221172
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            946.176,
+            903.0400000000001,
+            966.6560000000001,
+            923.4399999999999
+          ],
+          "area_norm": 0.00015
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "Person",
+          "confidence": 0.5369434356689453,
+          "xyxy": [
+            751.350341796875,
+            980.4424438476562,
+            764.3023071289062,
+            1016.3333129882812
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.5284343361854553,
+          "xyxy": [
+            1252.941162109375,
+            940.4672241210938,
+            1272.721435546875,
+            1005.425537109375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.3545059561729431,
+          "xyxy": [
+            922.890625,
+            884.3136596679688,
+            937.1344604492188,
+            925.0625610351562
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.33776551485061646,
+          "xyxy": [
+            1156.2919921875,
+            880.8472900390625,
+            1179.9080810546875,
+            924.9395141601562
+          ],
+          "best_same_class_iou": 0.3794548755678547,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.3298770487308502,
+          "xyxy": [
+            846.4863891601562,
+            513.3284912109375,
+            865.934814453125,
+            556.1393432617188
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.32941868901252747,
+          "xyxy": [
+            946.49951171875,
+            888.966796875,
+            958.843017578125,
+            925.6862182617188
+          ],
+          "best_same_class_iou": 0.4081359192602817,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.32851743698120117,
+          "xyxy": [
+            924.5722045898438,
+            886.5521240234375,
+            945.4180297851562,
+            926.4891357421875
+          ],
+          "best_same_class_iou": 0.08641124974497039,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.32362136244773865,
+          "xyxy": [
+            953.4329833984375,
+            889.6124267578125,
+            976.3095703125,
+            926.7098999023438
+          ],
+          "best_same_class_iou": 0.47567658238067667,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.3107827305793762,
+          "xyxy": [
+            548.3853149414062,
+            412.2939453125,
+            570.1727905273438,
+            461.56005859375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.29261472821235657,
+          "xyxy": [
+            942.1512451171875,
+            1067.634521484375,
+            957.4806518554688,
+            1095.369873046875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.2785069942474365,
+          "xyxy": [
+            1435.2940673828125,
+            910.06591796875,
+            1446.2646484375,
+            925.9596557617188
+          ],
+          "reason": "no_gt_of_class"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-ab1fb85dccb8e6325a99fca62a476ef7",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-ab1fb85dccb8e6325a99fca62a476ef7.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 30,
+      "pred_count": 32,
+      "tp": 21,
+      "fp": 11,
+      "fn": 9,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            889.28256,
+            901.6664,
+            946.7494399999999,
+            965.6680000000001
+          ],
+          "area_norm": 0.0013205036
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1155.072,
+            516.8,
+            1187.84,
+            545.36
+          ],
+          "area_norm": 0.00033600000000000004
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            516.096,
+            943.84,
+            550.912,
+            983.28
+          ],
+          "area_norm": 0.0004930000000000001
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            903.168,
+            892.1600000000001,
+            925.696,
+            916.6400000000001
+          ],
+          "area_norm": 0.00019799999999999996
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            618.496,
+            1147.8400000000001,
+            663.552,
+            1198.16
+          ],
+          "area_norm": 0.0008139999999999999
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            585.728,
+            1100.24,
+            610.304,
+            1141.04
+          ],
+          "area_norm": 0.00035999999999999997
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            784.384,
+            1060.8,
+            813.056,
+            1116.56
+          ],
+          "area_norm": 0.0005740000000000001
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            411.64799999999997,
+            734.4000000000001,
+            442.368,
+            764.32
+          ],
+          "area_norm": 0.00032999999999999994
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            434.176,
+            719.44,
+            454.656,
+            746.6400000000001
+          ],
+          "area_norm": 0.0002
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "boots",
+          "confidence": 0.6499690413475037,
+          "xyxy": [
+            623.075927734375,
+            1150.489013671875,
+            660.0881958007812,
+            1202.6231689453125
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.46249914169311523,
+          "xyxy": [
+            421.4646301269531,
+            736.7879028320312,
+            447.8309020996094,
+            762.954345703125
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.33653947710990906,
+          "xyxy": [
+            506.2627868652344,
+            739.5364990234375,
+            532.4323120117188,
+            763.7431640625
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.3221677839756012,
+          "xyxy": [
+            819.6285400390625,
+            1120.6112060546875,
+            860.1124267578125,
+            1169.614990234375
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.29898524284362793,
+          "xyxy": [
+            531.787353515625,
+            737.8798828125,
+            554.1946411132812,
+            762.06298828125
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.29468411207199097,
+          "xyxy": [
+            786.866455078125,
+            1064.58935546875,
+            817.4865112304688,
+            1123.41796875
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.25870272517204285,
+          "xyxy": [
+            1310.47900390625,
+            682.1571655273438,
+            1330.81103515625,
+            696.7891845703125
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "no_gloves",
+          "confidence": 0.6037381291389465,
+          "xyxy": [
+            904.01904296875,
+            883.1575927734375,
+            934.8810424804688,
+            914.5969848632812
+          ],
+          "best_same_class_iou": 0.4697357888275374,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_gloves",
+          "confidence": 0.40447571873664856,
+          "xyxy": [
+            524.5873413085938,
+            940.5919189453125,
+            555.717529296875,
+            969.6983642578125
+          ],
+          "best_same_class_iou": 0.42583940703387224,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_gloves",
+          "confidence": 0.29279589653015137,
+          "xyxy": [
+            467.2822570800781,
+            642.1309814453125,
+            487.2874450683594,
+            664.3331298828125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_gloves",
+          "confidence": 0.2561819851398468,
+          "xyxy": [
+            485.51910400390625,
+            647.7268676757812,
+            506.07110595703125,
+            668.4793701171875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-801ff8c7ea69847ba9cc5dcfb4df1892",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-801ff8c7ea69847ba9cc5dcfb4df1892.jpg",
+      "width": 1536,
+      "height": 1024,
+      "gt_count": 27,
+      "pred_count": 27,
+      "tp": 17,
+      "fp": 10,
+      "fn": 10,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            734.14656,
+            588.96384,
+            759.18336,
+            611.9833600000001
+          ],
+          "area_norm": 0.00036642399999999996
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            564.89472,
+            140.02176,
+            575.86176,
+            158.02367999999998
+          ],
+          "area_norm": 0.00012552119999999998
+        },
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            697.344,
+            694.272,
+            720.384,
+            732.16
+          ],
+          "area_norm": 0.0005549999999999999
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            755.712,
+            684.032,
+            778.752,
+            707.584
+          ],
+          "area_norm": 0.000345
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1058.304,
+            752.6400000000001,
+            1081.344,
+            776.192
+          ],
+          "area_norm": 0.000345
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1152.0,
+            444.416,
+            1173.504,
+            457.728
+          ],
+          "area_norm": 0.000182
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1159.68,
+            522.24,
+            1190.4,
+            548.864
+          ],
+          "area_norm": 0.00052
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            983.04,
+            826.368,
+            1013.76,
+            858.112
+          ],
+          "area_norm": 0.00062
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            543.13728,
+            140.02176,
+            593.1340799999999,
+            251.02336
+          ],
+          "area_norm": 0.00352842
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            546.816,
+            165.888,
+            585.216,
+            209.92
+          ],
+          "area_norm": 0.001075
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.29710814356803894,
+          "xyxy": [
+            698.8624877929688,
+            690.7861938476562,
+            716.9144897460938,
+            710.988525390625
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.4062267243862152,
+          "xyxy": [
+            766.8406372070312,
+            174.80239868164062,
+            782.9945678710938,
+            201.5373992919922
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.28754639625549316,
+          "xyxy": [
+            856.9489135742188,
+            204.08531188964844,
+            875.31787109375,
+            258.4447326660156
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.2618710398674011,
+          "xyxy": [
+            1025.6859130859375,
+            266.94781494140625,
+            1047.0562744140625,
+            308.42681884765625
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.5839616656303406,
+          "xyxy": [
+            765.5404663085938,
+            170.602294921875,
+            783.6443481445312,
+            226.87646484375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.5138042569160461,
+          "xyxy": [
+            1021.2869262695312,
+            249.2960662841797,
+            1048.541015625,
+            309.6167907714844
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.4212688207626343,
+          "xyxy": [
+            855.1095581054688,
+            199.37388610839844,
+            877.2115478515625,
+            261.6651306152344
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.34404417872428894,
+          "xyxy": [
+            577.5402221679688,
+            44.28634262084961,
+            590.5732421875,
+            69.99769592285156
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.6947532892227173,
+          "xyxy": [
+            731.7693481445312,
+            589.4747924804688,
+            757.9537353515625,
+            621.0997924804688
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.30474400520324707,
+          "xyxy": [
+            983.05126953125,
+            823.7843627929688,
+            1010.9768676757812,
+            849.4984741210938
+          ],
+          "reason": "no_gt_of_class"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-38d248f0e2100035cc7c30a81392baa8",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-38d248f0e2100035cc7c30a81392baa8.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 24,
+      "pred_count": 28,
+      "tp": 18,
+      "fp": 10,
+      "fn": 6,
+      "missed_boxes": [
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1546.24,
+            859.52,
+            1579.008,
+            886.72
+          ],
+          "area_norm": 0.00032
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1002.0659200000001,
+            1199.6492,
+            1067.9705600000002,
+            1245.4132
+          ],
+          "area_norm": 0.001082857
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1100.1344000000001,
+            1201.7436,
+            1133.78304,
+            1236.7364
+          ],
+          "area_norm": 0.0004227439
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1548.288,
+            965.5999999999999,
+            1581.056,
+            1000.96
+          ],
+          "area_norm": 0.000416
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1585.152,
+            960.1600000000001,
+            1630.208,
+            999.6
+          ],
+          "area_norm": 0.000638
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            788.13184,
+            813.1032,
+            845.9673600000001,
+            866.9592000000001
+          ],
+          "area_norm": 0.001118304
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.7294870615005493,
+          "xyxy": [
+            790.0149536132812,
+            814.7527465820312,
+            845.420166015625,
+            860.3115844726562
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.3959687054157257,
+          "xyxy": [
+            1019.4945678710938,
+            865.963134765625,
+            1075.9730224609375,
+            919.023193359375
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.630071222782135,
+          "xyxy": [
+            1100.8876953125,
+            1150.3232421875,
+            1139.656982421875,
+            1234.7685546875
+          ],
+          "best_same_class_iou": 0.322845335866109,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.5101915001869202,
+          "xyxy": [
+            1006.9390869140625,
+            1163.40673828125,
+            1073.7779541015625,
+            1244.27099609375
+          ],
+          "best_same_class_iou": 0.47797902361976863,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.4320884346961975,
+          "xyxy": [
+            1609.7266845703125,
+            967.4071044921875,
+            1638.690673828125,
+            994.8855590820312
+          ],
+          "best_same_class_iou": 0.27998361367145164,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.4166763424873352,
+          "xyxy": [
+            1482.711669921875,
+            1043.8929443359375,
+            1525.0738525390625,
+            1074.3533935546875
+          ],
+          "best_same_class_iou": 0.45904770603400497,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.38314399123191833,
+          "xyxy": [
+            1549.5428466796875,
+            975.7775268554688,
+            1611.6094970703125,
+            1002.7254028320312
+          ],
+          "best_same_class_iou": 0.3894557775123032,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.2585906386375427,
+          "xyxy": [
+            1570.15478515625,
+            971.408447265625,
+            1612.9229736328125,
+            1001.0997924804688
+          ],
+          "best_same_class_iou": 0.3458150432354634,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_gloves",
+          "confidence": 0.48766055703163147,
+          "xyxy": [
+            1383.3809814453125,
+            914.5626220703125,
+            1407.399169921875,
+            938.6260375976562
+          ],
+          "best_same_class_iou": 0.4450066533618245,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_gloves",
+          "confidence": 0.261883020401001,
+          "xyxy": [
+            990.7518920898438,
+            1020.6431274414062,
+            1017.311279296875,
+            1056.74365234375
+          ],
+          "best_same_class_iou": 0.3569259049207358,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__ultralytics-ppe-nov2026-022",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__ultralytics-ppe-nov2026-022.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 59,
+      "pred_count": 54,
+      "tp": 45,
+      "fp": 9,
+      "fn": 14,
+      "missed_boxes": [
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1593.11872,
+            532.236,
+            1638.87104,
+            592.756
+          ],
+          "area_norm": 0.00099413
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1623.9104,
+            539.6412,
+            1714.00192,
+            624.4372000000001
+          ],
+          "area_norm": 0.0027427765000000003
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            691.93728,
+            574.1036,
+            720.15872,
+            621.2275999999999
+          ],
+          "area_norm": 0.000477477
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            871.936,
+            468.66959999999995,
+            900.1574400000001,
+            496.93039999999996
+          ],
+          "area_norm": 0.0002863484
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            915.05664,
+            476.2924,
+            950.0160000000001,
+            507.23240000000004
+          ],
+          "area_norm": 0.00038834249999999997
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1363.9782400000001,
+            680.4692,
+            1441.98656,
+            710.1036
+          ],
+          "area_norm": 0.0008299811
+        },
+        {
+          "class_name": "Person",
+          "xyxy": [
+            1353.1648,
+            383.84639999999996,
+            1394.88256,
+            490.11679999999996
+          ],
+          "area_norm": 0.0015917118
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1358.86848,
+            384.93440000000004,
+            1395.15904,
+            418.55359999999996
+          ],
+          "area_norm": 0.0004380384
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            1438.70976,
+            324.8224,
+            1507.3382399999998,
+            363.8544
+          ],
+          "area_norm": 0.0009617369999999999
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            501.95455999999996,
+            371.586,
+            565.13536,
+            418.7099999999999
+          ],
+          "area_norm": 0.0010689525
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            1656.7296,
+            357.3264,
+            1713.2544,
+            401.7168
+          ],
+          "area_norm": 0.000900864
+        },
+        {
+          "class_name": "no_goggle",
+          "xyxy": [
+            700.70272,
+            328.406,
+            738.3859199999999,
+            376.83560000000006
+          ],
+          "area_norm": 0.000655224
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1005.568,
+            462.4,
+            1028.096,
+            489.59999999999997
+          ],
+          "area_norm": 0.00021999999999999998
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1359.872,
+            425.68,
+            1386.4959999999999,
+            524.9599999999999
+          ],
+          "area_norm": 0.0009489999999999999
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "gloves",
+          "confidence": 0.8098264932632446,
+          "xyxy": [
+            1651.974609375,
+            561.26611328125,
+            1712.4505615234375,
+            623.4591064453125
+          ],
+          "best_same_class_iou": 0.4923397410342787,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.6292492747306824,
+          "xyxy": [
+            1617.6728515625,
+            538.3043823242188,
+            1674.038818359375,
+            610.3131103515625
+          ],
+          "best_same_class_iou": 0.43438663975852604,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.33015793561935425,
+          "xyxy": [
+            1700.006591796875,
+            547.555419921875,
+            1736.053466796875,
+            587.1663208007812
+          ],
+          "best_same_class_iou": 0.06512101865398984,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.2638806998729706,
+          "xyxy": [
+            944.5491943359375,
+            369.4118957519531,
+            1023.9959716796875,
+            497.2737121582031
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.44782036542892456,
+          "xyxy": [
+            864.4514770507812,
+            344.923095703125,
+            958.2744140625,
+            499.2697448730469
+          ],
+          "best_same_class_iou": 0.47702061560673376,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.41382449865341187,
+          "xyxy": [
+            438.5851135253906,
+            310.76507568359375,
+            688.2634887695312,
+            800.4966430664062
+          ],
+          "best_same_class_iou": 0.505187850689993,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.36822399497032166,
+          "xyxy": [
+            952.2100830078125,
+            327.4336853027344,
+            1012.6199951171875,
+            538.9745483398438
+          ],
+          "best_same_class_iou": 0.7222593477543573,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.29120203852653503,
+          "xyxy": [
+            895.046142578125,
+            385.3058776855469,
+            980.3721923828125,
+            505.72833251953125
+          ],
+          "best_same_class_iou": 0.5520483287928691,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.26015132665634155,
+          "xyxy": [
+            1422.491455078125,
+            320.9580383300781,
+            1561.763671875,
+            716.2420043945312
+          ],
+          "best_same_class_iou": 0.6172678342316226,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-56088ecf75821c1b93f4015a2bc0a071",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-56088ecf75821c1b93f4015a2bc0a071.jpg",
+      "width": 1536,
+      "height": 1024,
+      "gt_count": 33,
+      "pred_count": 28,
+      "tp": 20,
+      "fp": 8,
+      "fn": 13,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            417.76896000000005,
+            146.13504,
+            434.15808,
+            162.49856
+          ],
+          "area_norm": 0.00017050660000000003
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            764.4902400000001,
+            346.0352,
+            780.1728,
+            359.43936
+          ],
+          "area_norm": 0.0001336489
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            376.32,
+            858.112,
+            417.79200000000003,
+            886.784
+          ],
+          "area_norm": 0.000756
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            967.6800000000001,
+            283.64799999999997,
+            986.1120000000001,
+            299.008
+          ],
+          "area_norm": 0.00017999999999999998
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            968.2790399999999,
+            191.09376,
+            986.0044800000001,
+            210.17087999999998
+          ],
+          "area_norm": 0.00021499020000000001
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1152.55296,
+            372.33152,
+            1165.9776,
+            387.98848000000004
+          ],
+          "area_norm": 0.0001336346
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1119.52896,
+            362.81344,
+            1141.89312,
+            377.9072
+          ],
+          "area_norm": 0.0002146144
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            979.2230400000001,
+            245.98015999999998,
+            987.59424,
+            255.49312
+          ],
+          "area_norm": 5.0630499999999996e-05
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            347.136,
+            732.1600000000001,
+            371.71200000000005,
+            757.76
+          ],
+          "area_norm": 0.0004
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            353.28,
+            783.36,
+            390.144,
+            814.08
+          ],
+          "area_norm": 0.0007199999999999999
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1155.0720000000001,
+            697.344,
+            1175.04,
+            722.944
+          ],
+          "area_norm": 0.000325
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1060.92288,
+            753.8790399999999,
+            1077.312,
+            785.23392
+          ],
+          "area_norm": 0.0003267154
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            1101.84192,
+            325.99039999999997,
+            1148.1830400000001,
+            373.66784
+          ],
+          "area_norm": 0.0014047151999999998
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.25585228204727173,
+          "xyxy": [
+            967.6207885742188,
+            184.89553833007812,
+            985.9378051757812,
+            202.53929138183594
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.2807449996471405,
+          "xyxy": [
+            361.88140869140625,
+            720.3914184570312,
+            410.8134460449219,
+            767.55078125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "gloves",
+          "confidence": 0.25754034519195557,
+          "xyxy": [
+            769.5448608398438,
+            331.9132080078125,
+            787.7031860351562,
+            348.1281433105469
+          ],
+          "best_same_class_iou": 0.04611005930871491,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.6647088527679443,
+          "xyxy": [
+            1101.76953125,
+            317.12017822265625,
+            1154.1727294921875,
+            372.2774353027344
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.33503738045692444,
+          "xyxy": [
+            432.8161315917969,
+            228.80215454101562,
+            447.2215881347656,
+            243.2725067138672
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.6446217894554138,
+          "xyxy": [
+            941.3259887695312,
+            184.32757568359375,
+            1025.4012451171875,
+            298.124267578125
+          ],
+          "best_same_class_iou": 0.5797191740743456,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.2680380344390869,
+          "xyxy": [
+            967.5265502929688,
+            185.1498565673828,
+            985.4293212890625,
+            203.68789672851562
+          ],
+          "best_same_class_iou": 0.475713936680137,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.3200572729110718,
+          "xyxy": [
+            971.9929809570312,
+            286.0801696777344,
+            993.796875,
+            299.65478515625
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-5fd28e2e77938704bc78db0ee3ed95c5",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-5fd28e2e77938704bc78db0ee3ed95c5.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 32,
+      "pred_count": 32,
+      "tp": 24,
+      "fp": 8,
+      "fn": 8,
+      "missed_boxes": [
+        {
+          "class_name": "boots",
+          "xyxy": [
+            1417.2160000000001,
+            1109.76,
+            1439.744,
+            1128.8
+          ],
+          "area_norm": 0.000154
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            821.248,
+            999.6,
+            839.6800000000001,
+            1021.36
+          ],
+          "area_norm": 0.000144
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            845.824,
+            1003.6800000000002,
+            870.4,
+            1024.08
+          ],
+          "area_norm": 0.00017999999999999998
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            499.712,
+            826.88,
+            518.144,
+            843.2
+          ],
+          "area_norm": 0.000108
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            518.144,
+            825.5200000000001,
+            534.528,
+            843.2
+          ],
+          "area_norm": 0.000104
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            1386.496,
+            1024.08,
+            1402.88,
+            1043.1200000000001
+          ],
+          "area_norm": 0.000112
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1792.0,
+            1068.96,
+            1816.576,
+            1096.16
+          ],
+          "area_norm": 0.00024
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1816.576,
+            1056.72,
+            1843.1999999999998,
+            1086.64
+          ],
+          "area_norm": 0.00028599999999999996
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.39511638879776,
+          "xyxy": [
+            1797.5380859375,
+            868.4818725585938,
+            1822.0115966796875,
+            917.6431884765625
+          ],
+          "best_same_class_iou": 0.30801567882911923,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.2949373126029968,
+          "xyxy": [
+            1799.15869140625,
+            884.6994018554688,
+            1829.1177978515625,
+            920.2664184570312
+          ],
+          "best_same_class_iou": 0.6037063394729798,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.2521527111530304,
+          "xyxy": [
+            1054.6158447265625,
+            764.2774047851562,
+            1077.619140625,
+            786.5703125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.5727034211158752,
+          "xyxy": [
+            1032.169189453125,
+            770.7274169921875,
+            1098.3939208984375,
+            842.3134155273438
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.30320224165916443,
+          "xyxy": [
+            1818.0897216796875,
+            1068.5679931640625,
+            1841.8563232421875,
+            1086.2528076171875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "boots",
+          "confidence": 0.2664816081523895,
+          "xyxy": [
+            1778.8839111328125,
+            1078.490234375,
+            1814.7464599609375,
+            1098.694091796875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.5655696392059326,
+          "xyxy": [
+            1031.178466796875,
+            762.9656982421875,
+            1099.2440185546875,
+            868.9349365234375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_gloves",
+          "confidence": 0.25804030895233154,
+          "xyxy": [
+            540.8455200195312,
+            756.7378540039062,
+            559.1666259765625,
+            780.2772216796875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-150feca69395fa769adccdc8e157e935",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-150feca69395fa769adccdc8e157e935.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 13,
+      "pred_count": 14,
+      "tp": 7,
+      "fp": 7,
+      "fn": 6,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            950.2719999999999,
+            656.88,
+            972.8,
+            675.92
+          ],
+          "area_norm": 0.000154
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            722.944,
+            647.36,
+            741.376,
+            663.68
+          ],
+          "area_norm": 0.000108
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            1097.728,
+            680.0,
+            1118.208,
+            701.76
+          ],
+          "area_norm": 0.00016
+        },
+        {
+          "class_name": "no_helmet",
+          "xyxy": [
+            210.944,
+            847.28,
+            231.424,
+            870.3999999999999
+          ],
+          "area_norm": 0.00017
+        },
+        {
+          "class_name": "no_gloves",
+          "xyxy": [
+            219.136,
+            877.2,
+            241.66400000000002,
+            901.6800000000001
+          ],
+          "area_norm": 0.00019799999999999996
+        },
+        {
+          "class_name": "no_vest",
+          "xyxy": [
+            948.2239999999999,
+            677.28,
+            974.848,
+            713.9999999999999
+          ],
+          "area_norm": 0.00035099999999999997
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.323178768157959,
+          "xyxy": [
+            724.8863525390625,
+            636.0589599609375,
+            738.8341674804688,
+            647.702392578125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.294094979763031,
+          "xyxy": [
+            1095.3802490234375,
+            671.008056640625,
+            1111.175537109375,
+            688.1519165039062
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "vest",
+          "confidence": 0.4340013861656189,
+          "xyxy": [
+            1383.5279541015625,
+            591.2848510742188,
+            1411.858154296875,
+            642.6154174804688
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.40503212809562683,
+          "xyxy": [
+            1763.6651611328125,
+            543.572509765625,
+            1780.517822265625,
+            588.8299560546875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "Person",
+          "confidence": 0.34098392724990845,
+          "xyxy": [
+            1375.2825927734375,
+            555.2022705078125,
+            1426.5758056640625,
+            651.4095458984375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.29339659214019775,
+          "xyxy": [
+            1400.0902099609375,
+            555.8218383789062,
+            1427.3021240234375,
+            594.281005859375
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_vest",
+          "confidence": 0.5542727708816528,
+          "xyxy": [
+            947.1762084960938,
+            667.568603515625,
+            972.3765869140625,
+            689.7183837890625
+          ],
+          "best_same_class_iou": 0.24317620213311691,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-9b649b7415bcb389744b5dcc00c39a00",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-9b649b7415bcb389744b5dcc00c39a00.jpg",
+      "width": 2048,
+      "height": 1536,
+      "gt_count": 8,
+      "pred_count": 14,
+      "tp": 7,
+      "fp": 7,
+      "fn": 1,
+      "missed_boxes": [
+        {
+          "class_name": "boots",
+          "xyxy": [
+            952.4736,
+            1173.74976,
+            1024.01024,
+            1292.29824
+          ],
+          "area_norm": 0.0026958974
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "boots",
+          "confidence": 0.3656373918056488,
+          "xyxy": [
+            964.5010986328125,
+            1227.947509765625,
+            1022.7122802734375,
+            1294.31884765625
+          ],
+          "best_same_class_iou": 0.4356655967342126,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.3516896665096283,
+          "xyxy": [
+            856.6138305664062,
+            408.3359680175781,
+            996.7489013671875,
+            634.663330078125
+          ],
+          "best_same_class_iou": 0.37676838151432596,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_gloves",
+          "confidence": 0.4585523307323456,
+          "xyxy": [
+            712.372314453125,
+            969.0669555664062,
+            789.3556518554688,
+            1067.2464599609375
+          ],
+          "best_same_class_iou": 0.9045466347193705,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.5719141960144043,
+          "xyxy": [
+            883.5211181640625,
+            1419.081787109375,
+            963.5181274414062,
+            1509.3701171875
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.5446391105651855,
+          "xyxy": [
+            945.7139892578125,
+            1156.3931884765625,
+            1023.5462646484375,
+            1294.930419921875
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.5203052163124084,
+          "xyxy": [
+            955.94482421875,
+            1219.6124267578125,
+            1023.7951049804688,
+            1295.289794921875
+          ],
+          "reason": "no_gt_of_class"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.29597654938697815,
+          "xyxy": [
+            944.6284790039062,
+            1157.357666015625,
+            1010.92578125,
+            1240.8841552734375
+          ],
+          "reason": "no_gt_of_class"
+        }
+      ]
+    },
+    {
+      "image_id": "val__source-3f184ae68fc6f7534cd774fed7b212fb",
+      "image_path": "outputs/artifacts/data/prepared/images/holdout/val__source-3f184ae68fc6f7534cd774fed7b212fb.jpg",
+      "width": 2048,
+      "height": 1360,
+      "gt_count": 23,
+      "pred_count": 19,
+      "tp": 12,
+      "fp": 7,
+      "fn": 11,
+      "missed_boxes": [
+        {
+          "class_name": "helmet",
+          "xyxy": [
+            798.2899199999999,
+            239.16279999999998,
+            838.79936,
+            269.2324
+          ],
+          "area_norm": 0.0004373358
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            909.312,
+            927.5200000000001,
+            935.936,
+            956.0799999999999
+          ],
+          "area_norm": 0.000273
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            921.6,
+            905.7600000000001,
+            942.08,
+            930.2400000000001
+          ],
+          "area_norm": 0.00017999999999999998
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1085.44,
+            733.0400000000001,
+            1114.112,
+            761.5999999999999
+          ],
+          "area_norm": 0.00029400000000000004
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            995.328,
+            779.2800000000001,
+            1028.096,
+            810.56
+          ],
+          "area_norm": 0.000368
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1323.008,
+            835.04,
+            1359.872,
+            867.6800000000001
+          ],
+          "area_norm": 0.000432
+        },
+        {
+          "class_name": "gloves",
+          "xyxy": [
+            1331.2,
+            752.08,
+            1363.968,
+            780.64
+          ],
+          "area_norm": 0.00033600000000000004
+        },
+        {
+          "class_name": "boots",
+          "xyxy": [
+            874.496,
+            966.9599999999999,
+            927.744,
+            991.4399999999999
+          ],
+          "area_norm": 0.00046799999999999994
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            946.176,
+            878.5600000000001,
+            968.7040000000001,
+            907.1199999999999
+          ],
+          "area_norm": 0.000231
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1021.952,
+            855.44,
+            1058.816,
+            877.2
+          ],
+          "area_norm": 0.000288
+        },
+        {
+          "class_name": "no_boots",
+          "xyxy": [
+            1277.952,
+            871.76,
+            1327.104,
+            903.0399999999998
+          ],
+          "area_norm": 0.000552
+        }
+      ],
+      "fp_boxes": [
+        {
+          "class_name": "helmet",
+          "confidence": 0.5477563738822937,
+          "xyxy": [
+            1080.3555908203125,
+            554.5332641601562,
+            1119.4346923828125,
+            595.7051391601562
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "helmet",
+          "confidence": 0.32787466049194336,
+          "xyxy": [
+            1049.449462890625,
+            868.5310668945312,
+            1092.6551513671875,
+            923.62548828125
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_helmet",
+          "confidence": 0.5592992305755615,
+          "xyxy": [
+            867.5748901367188,
+            829.3562622070312,
+            942.7467651367188,
+            932.9075927734375
+          ],
+          "best_same_class_iou": 0.25924431905814893,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.6052780747413635,
+          "xyxy": [
+            1048.745361328125,
+            867.510498046875,
+            1092.881591796875,
+            924.4489135742188
+          ],
+          "best_same_class_iou": 0.03032652223972882,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.29474955797195435,
+          "xyxy": [
+            1032.0565185546875,
+            858.1889038085938,
+            1091.1448974609375,
+            923.1085205078125
+          ],
+          "best_same_class_iou": 0.12319551699939388,
+          "reason": "background_or_low_iou"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.2751559615135193,
+          "xyxy": [
+            1314.1063232421875,
+            899.4879760742188,
+            1365.0498046875,
+            928.177490234375
+          ],
+          "best_same_class_iou": 0.6319866774162466,
+          "reason": "duplicate_detection"
+        },
+        {
+          "class_name": "no_boots",
+          "confidence": 0.25697436928749084,
+          "xyxy": [
+            884.9883422851562,
+            962.6715698242188,
+            926.2622680664062,
+            991.4364013671875
+          ],
+          "best_same_class_iou": 0.0,
+          "reason": "background_or_low_iou"
+        }
+      ]
+    }
+  ]
+}

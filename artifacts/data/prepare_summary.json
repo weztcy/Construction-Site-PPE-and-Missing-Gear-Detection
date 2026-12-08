@@ -1,0 +1,211 @@
+{
+  "seed": 42,
+  "val_fraction": 0.2,
+  "grouping_criteria": "Exact SHA-256 identity OR dHash Hamming distance <= 4",
+  "splits_csv_path": "outputs/artifacts/data/splits.csv",
+  "splits_csv_sha256": "d3b8f356a367f947a968a16c4760e9faf1b69116a726ce05b68f7e66aa52b314",
+  "prepared_data_yaml_path": "outputs/artifacts/data/prepared/data.yaml",
+  "raw_total_images": 1000,
+  "raw_total_boxes": 14863,
+  "split_image_counts": {
+    "excluded_leak": 2,
+    "holdout": 200,
+    "train": 638,
+    "val": 160
+  },
+  "split_box_counts": {
+    "holdout": 2961,
+    "train": 9521,
+    "val": 2365
+  },
+  "split_negative_counts": {},
+  "split_class_counts": {
+    "train": {
+      "helmet": 1024,
+      "gloves": 1240,
+      "vest": 1173,
+      "boots": 1624,
+      "goggles": 490,
+      "Person": 1565,
+      "no_helmet": 505,
+      "no_goggle": 210,
+      "no_gloves": 670,
+      "no_boots": 451,
+      "forklift": 219,
+      "no_vest": 350
+    },
+    "val": {
+      "helmet": 256,
+      "gloves": 304,
+      "vest": 302,
+      "boots": 377,
+      "goggles": 121,
+      "Person": 395,
+      "no_helmet": 129,
+      "no_goggle": 54,
+      "no_gloves": 169,
+      "no_boots": 116,
+      "forklift": 56,
+      "no_vest": 86
+    },
+    "holdout": {
+      "helmet": 294,
+      "gloves": 381,
+      "vest": 340,
+      "boots": 481,
+      "goggles": 139,
+      "Person": 481,
+      "no_helmet": 179,
+      "no_goggle": 82,
+      "no_gloves": 203,
+      "no_boots": 178,
+      "forklift": 73,
+      "no_vest": 130
+    }
+  },
+  "leak_exclusions": [
+    {
+      "sample_id": "train/source-3978abe9cfed5d8a5faa5a98dfe4b00a",
+      "group_id": "grp_0055",
+      "reason": "Group overlaps locked holdout split; excluded from train/val."
+    },
+    {
+      "sample_id": "train/source-efc23273c04e007083114c0f217335f0",
+      "group_id": "grp_0055",
+      "reason": "Group overlaps locked holdout split; excluded from train/val."
+    }
+  ],
+  "cross_split_group_leaks": [],
+  "cross_split_sha256_leaks": [],
+  "conversion_checks": {
+    "synthetic_checks": [
+      {
+        "name": "center_box",
+        "orig_xyxy": [
+          320.0,
+          210.0,
+          480.0,
+          390.0
+        ],
+        "letterbox_640_xyxy": [
+          256.0,
+          248.0,
+          384.0,
+          392.0
+        ],
+        "restored_xyxy": [
+          320.0,
+          210.0,
+          480.0,
+          390.0
+        ],
+        "max_abs_error_px": 0.0
+      },
+      {
+        "name": "top_left_edge",
+        "orig_xyxy": [
+          0.0,
+          0.0,
+          80.0,
+          60.0
+        ],
+        "letterbox_640_xyxy": [
+          0.0,
+          80.0,
+          64.0,
+          128.0
+        ],
+        "restored_xyxy": [
+          0.0,
+          0.0,
+          80.0,
+          60.0
+        ],
+        "max_abs_error_px": 0.0
+      },
+      {
+        "name": "bottom_right_edge",
+        "orig_xyxy": [
+          576.0,
+          863.9999999999999,
+          640.0,
+          960.0
+        ],
+        "letterbox_640_xyxy": [
+          490.5,
+          575.9999999999999,
+          533.1666666666666,
+          640.0
+        ],
+        "restored_xyxy": [
+          576.0,
+          863.9999999999999,
+          640.0,
+          960.0
+        ],
+        "max_abs_error_px": 0.0
+      }
+    ],
+    "real_image_checks": [
+      {
+        "image_id": "train__source-012007571544d108ad62099e53b8a827",
+        "split": "train",
+        "orig_size": [
+          1536,
+          1024
+        ],
+        "box_count": 41,
+        "classes_present": [
+          "Person",
+          "boots",
+          "forklift",
+          "gloves",
+          "goggles",
+          "helmet",
+          "no_boots",
+          "no_gloves",
+          "no_goggle",
+          "no_helmet",
+          "no_vest",
+          "vest"
+        ],
+        "max_roundtrip_error_px": 2.2737367544323206e-13
+      },
+      {
+        "image_id": "train__source-022057494459ca6f76f42787146319ff",
+        "split": "train",
+        "orig_size": [
+          2048,
+          1360
+        ],
+        "box_count": 8,
+        "classes_present": [
+          "Person",
+          "forklift",
+          "no_helmet",
+          "no_vest"
+        ],
+        "max_roundtrip_error_px": 1.1368683772161603e-13
+      },
+      {
+        "image_id": "train__source-0292c17e9ba0666451c96463de7eefe2",
+        "split": "train",
+        "orig_size": [
+          2048,
+          1360
+        ],
+        "box_count": 31,
+        "classes_present": [
+          "Person",
+          "boots",
+          "gloves",
+          "helmet",
+          "no_goggle",
+          "vest"
+        ],
+        "max_roundtrip_error_px": 2.2737367544323206e-13
+      }
+    ],
+    "status": "PASSED"
+  }
+}

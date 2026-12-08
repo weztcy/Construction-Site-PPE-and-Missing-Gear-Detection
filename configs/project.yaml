@@ -1,0 +1,145 @@
+project:
+  name: Construction Site PPE and Missing Gear Detection
+  seed: 42
+  deterministic: true
+  raw_dataset_dir: dataset/raw/construction-ppe/construction-ppe
+  raw_manifest_path: dataset/raw/construction-ppe/construction-ppe/manifest.jsonl
+  raw_package_manifest_path: dataset/manifests/construction-ppe.json
+  data_yaml_path: dataset/raw/construction-ppe/construction-ppe/data.yaml
+  artifacts_dir: outputs/artifacts
+  visualizations_dir: outputs/visualizations
+  screenshots_dir: outputs/screenshots
+
+classes:
+  names:
+    - helmet
+    - gloves
+    - vest
+    - boots
+    - goggles
+    - Person
+    - no_helmet
+    - no_goggle
+    - no_gloves
+    - no_boots
+    - forklift
+    - no_vest
+  ppe_classes:
+    - helmet
+    - gloves
+    - vest
+    - boots
+    - goggles
+  no_ppe_classes:
+    - no_helmet
+    - no_goggle
+    - no_gloves
+    - no_boots
+    - no_vest
+  context_classes:
+    - Person
+    - forklift
+  small_ppe_classes:
+    - helmet
+    - gloves
+    - boots
+    - goggles
+    - no_helmet
+    - no_goggle
+    - no_gloves
+    - no_boots
+  pairs:
+    - [helmet, no_helmet]
+    - [goggles, no_goggle]
+    - [gloves, no_gloves]
+    - [boots, no_boots]
+    - [vest, no_vest]
+
+audit:
+  clip_tolerance: 0.0001
+  near_duplicate_dhash_threshold: 4
+  min_box_area_norm: 1.0e-7
+  small_box_area_threshold: 0.0025
+
+split:
+  holdout_source_split: val
+  train_source_split: train
+  val_fraction: 0.20
+  exclude_holdout_group_leaks: true
+  stratify_rare_classes: true
+
+preprocessing:
+  normalize_range: [0.0, 1.0]
+  letterbox_color: [114, 114, 114]
+  letterbox_auto: false
+  max_det: 300
+
+experiments:
+  smoke_test:
+    epochs: 2
+    imgsz: 640
+    batch: 4
+    max_train_images: 16
+    max_val_images: 8
+    workers: 0
+  baseline:
+    model: yolo11n.pt
+    weights_source: Ultralytics official COCO pretrained yolo11n.pt
+    imgsz: 640
+    epochs: 35
+    batch: 8
+    nbs: 64
+    optimizer: AdamW
+    lr0: 0.001
+    lrf: 0.01
+    weight_decay: 0.0005
+    warmup_epochs: 3.0
+    patience: 15
+    amp: true
+    workers: 0
+    mosaic: 1.0
+    mixup: 0.0
+    hsv_h: 0.015
+    hsv_s: 0.7
+    hsv_v: 0.4
+    fliplr: 0.5
+    flipud: 0.0
+    scale: 0.5
+    translate: 0.1
+    close_mosaic: 10
+  variant:
+    model: yolo11n.pt
+    weights_source: Ultralytics official COCO pretrained yolo11n.pt
+    imgsz: 960
+    epochs: 35
+    batch: 4
+    nbs: 64
+    optimizer: AdamW
+    lr0: 0.001
+    lrf: 0.01
+    weight_decay: 0.0005
+    warmup_epochs: 3.0
+    patience: 15
+    amp: true
+    workers: 0
+    mosaic: 1.0
+    mixup: 0.0
+    hsv_h: 0.015
+    hsv_s: 0.7
+    hsv_v: 0.4
+    fliplr: 0.5
+    flipud: 0.0
+    scale: 0.5
+    translate: 0.1
+    close_mosaic: 10
+
+evaluation:
+  primary_metric: mAP50-95
+  tie_breaker: latency_ms_per_image
+  operating_point_iou: 0.50
+  nms_iou: 0.60
+  max_det: 300
+  confidence_candidates: [0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70]
+  threshold_selection_metric: no_ppe_macro_f1
+  threshold_tie_breaker: no_ppe_macro_recall
+  pair_conflict_iou: 0.30

@@ -1,0 +1,12 @@
+{
+  "total_pair_conflicts": 38,
+  "conflicts_by_pair": {
+    "helmet/no_helmet": 7,
+    "goggles/no_goggle": 0,
+    "gloves/no_gloves": 17,
+    "boots/no_boots": 6,
+    "vest/no_vest": 8
+  },
+  "pair_conflict_iou_threshold": 0.3,
+  "saved_conflict_overlays_count": 12
+}

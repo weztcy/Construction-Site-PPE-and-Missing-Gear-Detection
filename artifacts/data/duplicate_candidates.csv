@@ -1,0 +1,14 @@
+sample_a,sample_b,split_a,split_b,hamming_distance,same_sha256,decision
+train/source-3978abe9cfed5d8a5faa5a98dfe4b00a,train/source-efc23273c04e007083114c0f217335f0,train,train,1,False,group_near_duplicate
+train/source-3978abe9cfed5d8a5faa5a98dfe4b00a,val/source-9e10b0409f922546c35b276eb5a5756e,train,val,3,False,group_near_duplicate
+train/source-efc23273c04e007083114c0f217335f0,val/source-9e10b0409f922546c35b276eb5a5756e,train,val,4,False,group_near_duplicate
+train/ultralytics-ppe-nov2026-043,val/ultralytics-ppe-nov2026-397,train,val,7,False,reviewed_keep_separate
+train/ultralytics-ppe-nov2026-069,train/ultralytics-ppe-nov2026-310,train,train,8,False,reviewed_keep_separate
+train/ultralytics-ppe-nov2026-110,train/ultralytics-ppe-nov2026-310,train,train,8,False,reviewed_keep_separate
+train/ultralytics-ppe-nov2026-129,train/ultralytics-ppe-nov2026-610,train,train,8,False,reviewed_keep_separate
+train/ultralytics-ppe-nov2026-163,train/ultralytics-ppe-nov2026-429,train,train,8,False,reviewed_keep_separate
+train/ultralytics-ppe-nov2026-363,train/ultralytics-ppe-nov2026-415,train,train,7,False,reviewed_keep_separate
+train/ultralytics-ppe-nov2026-484,val/ultralytics-ppe-nov2026-272,train,val,8,False,reviewed_keep_separate
+train/ultralytics-ppe-nov2026-569,val/source-9b649b7415bcb389744b5dcc00c39a00,train,val,8,False,reviewed_keep_separate
+train/ultralytics-ppe-nov2026-601,train/ultralytics-ppe-nov2026-685,train,train,7,False,reviewed_keep_separate
+train/ultralytics-ppe-nov2026-601,val/ultralytics-ppe-nov2026-075,train,val,7,False,reviewed_keep_separate

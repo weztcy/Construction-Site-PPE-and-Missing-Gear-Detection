@@ -1,0 +1,29 @@
+{
+  "protocol_path": "outputs/artifacts/evaluation/protocol.json",
+  "selected_experiment": "variant",
+  "selected_run_id": "variant-01",
+  "holdout_results": {
+    "baseline": {
+      "run_id": "baseline-01",
+      "mAP50_95": 0.522297,
+      "mAP50": 0.738228,
+      "conf_threshold": 0.15,
+      "no_ppe_macro_f1": 0.616246,
+      "no_ppe_macro_recall": 0.554373,
+      "no_ppe_macro_precision": 0.698405,
+      "latency_ms_per_image": 26.577,
+      "pair_conflicts": 58
+    },
+    "variant": {
+      "run_id": "variant-01",
+      "mAP50_95": 0.575001,
+      "mAP50": 0.812914,
+      "conf_threshold": 0.25,
+      "no_ppe_macro_f1": 0.694227,
+      "no_ppe_macro_recall": 0.635979,
+      "no_ppe_macro_precision": 0.765595,
+      "latency_ms_per_image": 28.829,
+      "pair_conflicts": 31
+    }
+  }
+}

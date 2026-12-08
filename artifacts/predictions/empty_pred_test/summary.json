@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "protocol_path": "outputs/artifacts/predictions/_test_inputs/protocol_empty_test.json",
+  "input_path": "dataset/raw/construction-ppe/construction-ppe/images/val/source-00f1fbfd9c8193a3c5a071512cf8c0a7.jpg",
+  "output_dir": "outputs/artifacts/predictions/empty_pred_test",
+  "total_files": 1,
+  "success_count": 1,
+  "error_count": 0,
+  "results": [
+    {
+      "file": "dataset/raw/construction-ppe/construction-ppe/images/val/source-00f1fbfd9c8193a3c5a071512cf8c0a7.jpg",
+      "status": "ok",
+      "error": "",
+      "json_output": "outputs/artifacts/predictions/empty_pred_test/json/source-00f1fbfd9c8193a3c5a071512cf8c0a7.json",
+      "overlay_output": "outputs/artifacts/predictions/empty_pred_test/overlays/source-00f1fbfd9c8193a3c5a071512cf8c0a7_overlay.png",
+      "detection_count": 0
+    }
+  ]
+}

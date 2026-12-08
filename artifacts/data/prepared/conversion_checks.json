@@ -1,0 +1,131 @@
+{
+  "synthetic_checks": [
+    {
+      "name": "center_box",
+      "orig_xyxy": [
+        320.0,
+        210.0,
+        480.0,
+        390.0
+      ],
+      "letterbox_640_xyxy": [
+        256.0,
+        248.0,
+        384.0,
+        392.0
+      ],
+      "restored_xyxy": [
+        320.0,
+        210.0,
+        480.0,
+        390.0
+      ],
+      "max_abs_error_px": 0.0
+    },
+    {
+      "name": "top_left_edge",
+      "orig_xyxy": [
+        0.0,
+        0.0,
+        80.0,
+        60.0
+      ],
+      "letterbox_640_xyxy": [
+        0.0,
+        80.0,
+        64.0,
+        128.0
+      ],
+      "restored_xyxy": [
+        0.0,
+        0.0,
+        80.0,
+        60.0
+      ],
+      "max_abs_error_px": 0.0
+    },
+    {
+      "name": "bottom_right_edge",
+      "orig_xyxy": [
+        576.0,
+        863.9999999999999,
+        640.0,
+        960.0
+      ],
+      "letterbox_640_xyxy": [
+        490.5,
+        575.9999999999999,
+        533.1666666666666,
+        640.0
+      ],
+      "restored_xyxy": [
+        576.0,
+        863.9999999999999,
+        640.0,
+        960.0
+      ],
+      "max_abs_error_px": 0.0
+    }
+  ],
+  "real_image_checks": [
+    {
+      "image_id": "train__source-012007571544d108ad62099e53b8a827",
+      "split": "train",
+      "orig_size": [
+        1536,
+        1024
+      ],
+      "box_count": 41,
+      "classes_present": [
+        "Person",
+        "boots",
+        "forklift",
+        "gloves",
+        "goggles",
+        "helmet",
+        "no_boots",
+        "no_gloves",
+        "no_goggle",
+        "no_helmet",
+        "no_vest",
+        "vest"
+      ],
+      "max_roundtrip_error_px": 2.2737367544323206e-13
+    },
+    {
+      "image_id": "train__source-022057494459ca6f76f42787146319ff",
+      "split": "train",
+      "orig_size": [
+        2048,
+        1360
+      ],
+      "box_count": 8,
+      "classes_present": [
+        "Person",
+        "forklift",
+        "no_helmet",
+        "no_vest"
+      ],
+      "max_roundtrip_error_px": 1.1368683772161603e-13
+    },
+    {
+      "image_id": "train__source-0292c17e9ba0666451c96463de7eefe2",
+      "split": "train",
+      "orig_size": [
+        2048,
+        1360
+      ],
+      "box_count": 31,
+      "classes_present": [
+        "Person",
+        "boots",
+        "gloves",
+        "helmet",
+        "no_goggle",
+        "vest"
+      ],
+      "max_roundtrip_error_px": 2.2737367544323206e-13
+    }
+  ],
+  "status": "PASSED"
+}

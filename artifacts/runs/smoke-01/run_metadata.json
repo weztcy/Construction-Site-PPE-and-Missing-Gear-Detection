@@ -1,0 +1,76 @@
+{
+  "run_id": "smoke-01",
+  "experiment": "baseline",
+  "smoke_test": true,
+  "seed": 42,
+  "splits_csv_path": "outputs/artifacts/data/splits.csv",
+  "splits_csv_sha256": "d3b8f356a367f947a968a16c4760e9faf1b69116a726ce05b68f7e66aa52b314",
+  "model_architecture": "yolo11n.pt",
+  "weights_source": "Ultralytics official COCO pretrained yolo11n.pt",
+  "imgsz_requested": 640,
+  "imgsz_actual": 640,
+  "batch_requested": 4,
+  "batch_actual": 4,
+  "nbs": 64,
+  "epochs_configured": 2,
+  "epochs_completed": 2,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "lrf": 0.01,
+  "device": "0",
+  "oom_fallback_events": [],
+  "runtime": {
+    "python_version": "3.15.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+    "torch_version": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_device_count": 1,
+    "gpu_name": "NVIDIA GeForce RTX 2070 SUPER",
+    "gpu_total_vram_mb": 8191.56,
+    "gpu_free_vram_mb": 6839.0,
+    "ultralytics_version": "8.4.226"
+  },
+  "best_checkpoint": "outputs/artifacts/runs/smoke-01/weights/best.pt",
+  "best_checkpoint_sha256": "640946214a31f85ce152c2866e05aac9b017603eafdb6dfaf02cfdc247786b94",
+  "last_checkpoint": "outputs/artifacts/runs/smoke-01/weights/last.pt",
+  "last_checkpoint_sha256": "a637b1a28bbc7052a8c111c1ad72827aaf14383a0fabd7aa24a1ae6169939588",
+  "results_csv": "outputs/artifacts/runs/smoke-01/results.csv",
+  "smoke_verification": {
+    "orig_size": [
+      1536,
+      1024
+    ],
+    "overlay_size": [
+      1536,
+      1024
+    ],
+    "dummy_input_shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "raw_model_output_shape": [
+      1,
+      16,
+      8400
+    ],
+    "num_detections_conf005": 43,
+    "detected_class_ids": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "valid_class_id_range": true,
+    "losses_finite": true,
+    "epochs_logged": 2,
+    "best_checkpoint_exists": true,
+    "last_checkpoint_exists": true
+  }
+}

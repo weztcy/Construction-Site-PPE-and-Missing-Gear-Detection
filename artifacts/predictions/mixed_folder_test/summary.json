@@ -1,0 +1,43 @@
+{
+  "status": "ok",
+  "protocol_path": "outputs/artifacts/evaluation/protocol.json",
+  "input_path": "outputs/artifacts/predictions/_test_inputs/mixed_folder",
+  "output_dir": "outputs/artifacts/predictions/mixed_folder_test",
+  "total_files": 4,
+  "success_count": 2,
+  "error_count": 2,
+  "results": [
+    {
+      "file": "outputs/artifacts/predictions/_test_inputs/mixed_folder/broken.jpg",
+      "status": "error_corrupt_or_unreadable",
+      "error": "No module named 'pi_heif'",
+      "json_output": "",
+      "overlay_output": "",
+      "detection_count": 0
+    },
+    {
+      "file": "outputs/artifacts/predictions/_test_inputs/mixed_folder/readme.txt",
+      "status": "error_unsupported_format",
+      "error": "Unsupported file extension '.txt'",
+      "json_output": "",
+      "overlay_output": "",
+      "detection_count": 0
+    },
+    {
+      "file": "outputs/artifacts/predictions/_test_inputs/mixed_folder/sample.jpg",
+      "status": "ok",
+      "error": "",
+      "json_output": "outputs/artifacts/predictions/mixed_folder_test/json/sample.json",
+      "overlay_output": "outputs/artifacts/predictions/mixed_folder_test/overlays/sample_overlay.png",
+      "detection_count": 9
+    },
+    {
+      "file": "outputs/artifacts/predictions/_test_inputs/mixed_folder/sub/sample.jpg",
+      "status": "ok",
+      "error": "",
+      "json_output": "outputs/artifacts/predictions/mixed_folder_test/json/sample_9799137e.json",
+      "overlay_output": "outputs/artifacts/predictions/mixed_folder_test/overlays/sample_9799137e_overlay.png",
+      "detection_count": 14
+    }
+  ]
+}

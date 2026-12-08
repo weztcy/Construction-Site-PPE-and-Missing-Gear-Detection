@@ -1,0 +1,420 @@
+{
+  "image_name": "source-012007571544d108ad62099e53b8a827.jpg",
+  "source_path": "dataset/raw/construction-ppe/construction-ppe/images/train/source-012007571544d108ad62099e53b8a827.jpg",
+  "original_dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "preprocessing": {
+    "imgsz": 960,
+    "letterbox_ratio": 0.625,
+    "letterbox_pad_xy": [
+      0.0,
+      160.0
+    ],
+    "normalize_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "conf_threshold": 0.25,
+  "detection_count": 36,
+  "detections": [
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "confidence": 0.941402,
+      "bbox_xyxy": [
+        903.86,
+        607.28,
+        1082.77,
+        999.48
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "confidence": 0.935465,
+      "bbox_xyxy": [
+        1197.6,
+        574.72,
+        1344.48,
+        895.38
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "vest",
+      "confidence": 0.931459,
+      "bbox_xyxy": [
+        180.0,
+        734.88,
+        296.11,
+        882.21
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "helmet",
+      "confidence": 0.930496,
+      "bbox_xyxy": [
+        982.49,
+        605.6,
+        1043.68,
+        656.22
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "vest",
+      "confidence": 0.899374,
+      "bbox_xyxy": [
+        908.68,
+        650.3,
+        1011.69,
+        812.62
+      ]
+    },
+    {
+      "class_id": 10,
+      "class_name": "forklift",
+      "confidence": 0.889452,
+      "bbox_xyxy": [
+        7.72,
+        511.57,
+        695.6,
+        1024.0
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "confidence": 0.870505,
+      "bbox_xyxy": [
+        1127.38,
+        162.11,
+        1168.18,
+        276.47
+      ]
+    },
+    {
+      "class_id": 9,
+      "class_name": "no_boots",
+      "confidence": 0.85352,
+      "bbox_xyxy": [
+        1252.99,
+        854.39,
+        1302.76,
+        891.82
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "confidence": 0.849934,
+      "bbox_xyxy": [
+        748.62,
+        182.25,
+        793.68,
+        309.16
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "vest",
+      "confidence": 0.845821,
+      "bbox_xyxy": [
+        1129.19,
+        177.12,
+        1165.2,
+        226.09
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "confidence": 0.83873,
+      "bbox_xyxy": [
+        731.53,
+        355.66,
+        831.09,
+        546.52
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "vest",
+      "confidence": 0.837723,
+      "bbox_xyxy": [
+        733.37,
+        379.57,
+        789.38,
+        455.32
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "confidence": 0.830971,
+      "bbox_xyxy": [
+        928.44,
+        962.56,
+        969.46,
+        995.98
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "confidence": 0.818854,
+      "bbox_xyxy": [
+        228.43,
+        160.91,
+        272.07,
+        263.76
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "confidence": 0.812566,
+      "bbox_xyxy": [
+        178.85,
+        686.63,
+        383.75,
+        914.04
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "vest",
+      "confidence": 0.759709,
+      "bbox_xyxy": [
+        753.4,
+        201.6,
+        789.42,
+        250.56
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "helmet",
+      "confidence": 0.739136,
+      "bbox_xyxy": [
+        1141.9,
+        161.99,
+        1159.28,
+        178.06
+      ]
+    },
+    {
+      "class_id": 11,
+      "class_name": "no_vest",
+      "confidence": 0.733698,
+      "bbox_xyxy": [
+        1196.13,
+        614.11,
+        1295.16,
+        738.82
+      ]
+    },
+    {
+      "class_id": 6,
+      "class_name": "no_helmet",
+      "confidence": 0.73369,
+      "bbox_xyxy": [
+        1247.64,
+        576.36,
+        1300.9,
+        634.17
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "gloves",
+      "confidence": 0.689856,
+      "bbox_xyxy": [
+        1052.56,
+        752.24,
+        1084.95,
+        780.49
+      ]
+    },
+    {
+      "class_id": 2,
+      "class_name": "vest",
+      "confidence": 0.682782,
+      "bbox_xyxy": [
+        236.5,
+        177.21,
+        268.22,
+        214.67
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "gloves",
+      "confidence": 0.677221,
+      "bbox_xyxy": [
+        1028.7,
+        702.14,
+        1072.41,
+        739.23
+      ]
+    },
+    {
+      "class_id": 8,
+      "class_name": "no_gloves",
+      "confidence": 0.636865,
+      "bbox_xyxy": [
+        1293.02,
+        682.62,
+        1326.27,
+        713.59
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "helmet",
+      "confidence": 0.551553,
+      "bbox_xyxy": [
+        768.36,
+        183.27,
+        786.13,
+        199.56
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "helmet",
+      "confidence": 0.538345,
+      "bbox_xyxy": [
+        226.59,
+        691.69,
+        285.68,
+        724.45
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "confidence": 0.484206,
+      "bbox_xyxy": [
+        912.65,
+        935.01,
+        934.98,
+        961.77
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "confidence": 0.439833,
+      "bbox_xyxy": [
+        732.09,
+        513.9,
+        750.56,
+        546.5
+      ]
+    },
+    {
+      "class_id": 6,
+      "class_name": "no_helmet",
+      "confidence": 0.354654,
+      "bbox_xyxy": [
+        760.81,
+        357.98,
+        784.79,
+        381.38
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "confidence": 0.327809,
+      "bbox_xyxy": [
+        747.58,
+        520.07,
+        772.13,
+        545.01
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_name": "gloves",
+      "confidence": 0.319725,
+      "bbox_xyxy": [
+        1042.07,
+        709.29,
+        1073.86,
+        740.79
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "confidence": 0.315915,
+      "bbox_xyxy": [
+        775.5,
+        290.41,
+        791.04,
+        304.55
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "confidence": 0.314976,
+      "bbox_xyxy": [
+        748.25,
+        290.12,
+        763.18,
+        309.34
+      ]
+    },
+    {
+      "class_id": 5,
+      "class_name": "Person",
+      "confidence": 0.276849,
+      "bbox_xyxy": [
+        542.13,
+        190.0,
+        557.53,
+        245.88
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "helmet",
+      "confidence": 0.273316,
+      "bbox_xyxy": [
+        244.25,
+        162.36,
+        256.5,
+        176.33
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "confidence": 0.265716,
+      "bbox_xyxy": [
+        752.17,
+        522.63,
+        777.0,
+        542.6
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "boots",
+      "confidence": 0.261132,
+      "bbox_xyxy": [
+        763.87,
+        290.67,
+        785.79,
+        306.63
+      ]
+    }
+  ]
+}
